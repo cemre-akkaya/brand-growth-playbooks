@@ -42,6 +42,27 @@ Top positioning strategists conduct 15-minute interviews with 10 recent buyers t
 3. **Active Looking (The Triggering Event):** What specific incident occurred that transformed passive interest into an urgent mandate? (e.g., an executive reprimand, a ruined vacation, a blown deadline, an embarrassing physical symptom).
 4. **Deciding & Buying (The Final Barrier):** What hesitation or doubt made their hand shake over the mouse right before submitting payment?
 
+### Phase 1.1: Breaking "Functional Fixedness" & Before-and-After Contrast (Katelyn Bourgoin / Why We Buy Standard)
+
+#### 1. What is Functional Fixedness?
+In cognitive psychology, **Functional Fixedness** is a mental bias that limits a person to using an object or tool only in the way it is traditionally used. In commercial buying:
+* Customers tolerate agonizing friction (e.g., spending 6 hours manually updating spreadsheets, suffering bloated skin reactions, dealing with complex invoicing) simply because *"that's how our industry has always done it."*
+* They do not search for new solutions because their brain cannot conceive that a different category of product could eliminate the problem entirely.
+
+#### 2. The Before-and-After Contrast Engine (The Psychological Antidote)
+To break functional fixedness, you cannot politely describe product benefits. You must engineer a **jarring sensory contrast** between their current reality and their transformed state:
+* **The "Before" State (Sensory Agitation):**
+  - Anchor the scene in visceral, specific detail: The exact time of day (11:45 PM on a Sunday), physical discomfort (rubbing tired eyes), or emotional embarrassment (apologizing to a client for another delayed deliverable).
+* **The "After" State (Effortless Status & Relief):**
+  - Highlight the calm, automated, high-velocity outcome: 1-click execution, waking up with glowing skin, leaving the office at 4 PM on a Friday.
+* **The "Delta" Metric:**
+  - Make the contrast mathematically undeniable: *"14 hours of manual chaos $\rightarrow$ 3 minutes of automated peace."*
+
+#### 3. The "NicheMaxxing" Principle
+Amateur brands try to speak to 3 different customer avatars at once (*"Great for students, busy moms, and enterprise executives!"*), which fatally dilutes the Before-and-After contrast.
+* **The Law of Extreme Focus:** When you "niche-maxx" down to one hyper-specific ICP facing one acute problem, your Before-and-After contrast feels like a documentary of their exact life.
+* **Conversion Impact:** Highlighting a single customer profile with radical precision regularly produces **$2.5\times–4\times$ higher conversion rates** than generic multi-avatar positioning.
+
 ### Phase 2: April Dunford's Positioning Architecture (*Obviously Awesome* & *Sales Pitch*)
 Before drafting slogans or launching ads, define the 5 structural positioning pillars and translate them into a high-converting narrative pitch:
 

@@ -102,6 +102,12 @@ A high-converting PLP is not a static grid; it is an active browse-and-buy machi
 * **Why It Converts at 15–20%:** The customer’s credit card has already been authenticated. They can accept the offer with a single tap without re-entering shipping or billing details.
 * **The Offer:** A second unit of the same item at a steep 35% discount (*"Wait! Add a second bottle to your order right now for 35% off"*), or a complementary accessory.
 
+### Lever 5.1: The 120-Minute "Before It Ships" Order Stacking Protocol (Shopify Order Edits API)
+While traditional OCUs occur on the post-checkout screen, **the highest-converting asynchronous upsell occurs inside the Order Confirmation Email**:
+* **The 120-Minute Fulfillment Hold:** Configure warehouse / 3PL software (ShipBob, Whiplash) with a mandatory 2-hour delay before generating pick-and-pack slips.
+* **1-Click Stacking via Tokenized Billing:** The customer taps a dynamic recommendation block inside their confirmation email (*"Add this Travel Serum to your box before it ships"*). Using Shopify's Order Editing API (or Rebuy/AfterSell), the item is appended to the existing open order with zero re-entry of payment or shipping info.
+* **Zero Incremental Shipping Arbitrage:** Positioned as a mutual logistics win: *"Save 20% + Enjoy $0 Added Shipping because it ships in your existing package."* Capitalizes on the peak post-purchase dopamine window without incurring secondary parcel fees.
+
 ### Lever 6: The Nik Sharma DTC Funnel Architectures (Advertorials, Listicles & Landing Pages)
 Dumping paid Meta, TikTok, or Google ad traffic directly onto a generic product detail page (converting at 1%–2%) is leaving millions on the table. Nik Sharma (Sharma Brands) popularized 3 specialized funnel architectures that consistently convert at **5%–9%+**:
 
