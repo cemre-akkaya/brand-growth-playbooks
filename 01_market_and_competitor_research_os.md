@@ -54,6 +54,11 @@ Top operators **never touch ad spend, copy, or funnels before auditing unit econ
 7. **Post-Purchase Attribution Survey (Zero-Party Truth):**
    - Install a 1-question post-purchase survey on the order confirmation screen (Fairing / Kno Commerce): *"How did you first hear about us?"*
    - Cross-reference self-reported customer attribution against platform pixel reports to discover dark-social, podcast, creator, and word-of-mouth lift.
+8. **The "Activity vs. Outcomes" Audit (Avinash Kaushik / TMAI #535 Standard):**
+   - Exposes marketing's greatest operational vulnerability: buying **Activity** (CPMs, impressions, clicks, views) rather than **Outcomes** (incremental gross margin dollars, cash flow, repeat customer velocity).
+   - *The Amazon 63% Impression Scandal:* Amazon Advertising officially acknowledged that across search results, product pages, and category banners, **63% of billed impressions never actually appeared on a physical screen** (they were logged the millisecond an ad left the server, long before any human scrolled).
+   - Marketers celebrated when CTR rose from 0.10% to 0.27% while CPM jumped from $5 to $13.51, blind to the mathematical reality that they paid $2M for the exact same 8,000 customer orders.
+   - *Strategic Rule:* Never optimize for platform activity metrics. Audit only true business-level leverage: Net-New Customer Acquisition Cost (nCAC), blended MER, and total CM2 dollar volume.
 
 ### Phase 0.5: The Competitive Distinctiveness & Message Resonance Audit (Peep Laja / Wynter Standard)
 Before benchmarking features, audit brand distinctiveness and clarity against the top 3 rivals:
@@ -66,13 +71,18 @@ Before benchmarking features, audit brand distinctiveness and clarity against th
    - **Relevance:** Does the copy address the prospect's acute priority today, or does it sound like a generic benefit?
    - **Differentiation:** Does the copy give a compelling, logical reason to fire their existing solution?
 
-### Phase 1: The "Flaw Mine" Extraction (2-Star & 3-Star Audit)
-* Do not look at 1-star reviews (mostly shipping delays or angry rants) or 5-star reviews (often incentivized or generic).
-* Focus strictly on **2-star and 3-star reviews**. These come from thoughtful customers who wanted the product to work but hit a structural failure.
-* Cluster complaints into 3 buckets:
-  1. *Product Performance Gaps:* What did the product promise that it failed to deliver?
-  2. *Hidden Operational Costs:* Surprise fees, forced subscriptions, terrible customer support, difficult cancellation.
-  3. *Onboarding / Usability Friction:* Where did the user feel stupid, overwhelmed, or confused?
+### Phase 1: The "Flaw Mine" & Anti-Survivorship Bias Protocol (Avinash Kaushik / TMAI #230 Standard)
+* **The Survivorship Bias Trap:** Studying only the 0.001% winners (e.g., Airbnb, Wayfair, Gymshark on business podcasts) creates dangerous strategic delusions. Founders attribute their success to "passion and perseverance," ignoring that in that exact same category, 20,000 identical companies went bankrupt.
+* **The Competitor Failure Mode Teardown:** For every Wayfair, 68 direct competitors collapsed. True competitive intelligence requires studying **structural failure modes**:
+  - What killed the 25 competitors that died in this category?
+  - Was it positive Cash Conversion Cycles, rising return rates on oversized items, unhedged ad channel dependency, or high customer support overhead?
+* **The 2-Star & 3-Star Review Audit:**
+  - Do not look at 1-star reviews (mostly shipping delays or angry rants) or 5-star reviews (often incentivized or generic).
+  - Focus strictly on **2-star and 3-star reviews**. These come from thoughtful customers who wanted the product to work but hit a structural failure.
+  - Cluster complaints into 3 buckets:
+    1. *Product Performance Gaps:* What did the product promise that it failed to deliver?
+    2. *Hidden Operational Costs:* Surprise fees, forced subscriptions, terrible customer support, difficult cancellation.
+    3. *Onboarding / Usability Friction:* Where did the user feel stupid, overwhelmed, or confused?
 
 ### Phase 2: Creative & Messaging Intelligence (Meta Ad Library Longevity Audit)
 * Open the competitor’s Meta Ad Library.

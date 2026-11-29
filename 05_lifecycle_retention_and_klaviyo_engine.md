@@ -156,11 +156,18 @@ Flow Trigger Hierarchy:
 
 ### Flow 9: Lapsed Buyer Winback Flow (3–4 Emails + 1 SMS)
 * **Trigger:** Placed Order 90–120 Days Ago (dependent on buying cycle).
+* **The "10% Off" Winback Fallacy (Max Sturtevant / The Inbox Testing Standard):**
+  - Most brands default to sending a generic *"We miss you, take 10% off"* code. A/B testing on thousands of churned customers reveals this is the lowest-performing offer in retention.
+  - *Why It Fails:* Lapsed buyers already know your product and pricing. A 10% discount is psychologically trivial and fails to overcome inertia, while needlessly slashing margins on the customers who would have repurchased anyway.
+  - *The 3 High-Converting Winback Offer Frameworks:*
+    1. **The High-Perceived-Value Gift-With-Purchase (GWP):** *"Restock your routine this weekend $\rightarrow$ We'll slip our new full-size bestselling balm into your box for $0."* Converts at **$2.4\times$ higher revenue per recipient** than percentage discounts while preserving full-price retail perception.
+    2. **The "Vault" or Formula Innovation Pivot:** *"A lot has changed since your last order. Here's how we re-engineered our formula based on 1,000 customer reviews."* Re-hooks curiosity rather than relying on price bribery.
+    3. **The Tiered Restock Bundle:** Offering a 3-pack or complete routine bundle with tiered free gifts rather than discounting single units.
 * **Architecture:**
-  - **Email 1:** Emotional reconnection: *"We've missed you"* + What's new (new product variants, updated formulas).
-  - *Wait 7 Days:* **SMS 1:** Reactivation discount: *"Take 15% off your next restock with code BACK15"*.
-  - *Wait 3 Days:* **Email 2:** Deep dive into top customer favorite launched since their last visit.
-  - *Wait 3 Days:* **Email 3:** Last chance reactivation discount before profile sunsetting.
+  - **Email 1:** Emotional reconnection: *"A quick update since your last visit"* + What's new (improved formula, new companion products).
+  - *Wait 5 Days:* **Email 2:** The Value-Add Incentive: Free full-size gift or exclusive vault access unlocked on restock.
+  - *Wait 4 Days:* **SMS 1:** Frictionless 1-tap restock alert (*"Quick restock: Tap here to claim your free gift before warehouse cutoff"*).
+  - *Wait 3 Days:* **Email 3:** Last chance notice before profile sunsetting and VIP perks expiration.
 
 ### Flow 10: Automated Sunset & Deliverability Shield Flow (1 Email)
 * **Trigger:** Has not opened an email in the past 120–150 days.

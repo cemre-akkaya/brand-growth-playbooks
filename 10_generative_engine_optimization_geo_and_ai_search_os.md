@@ -82,8 +82,28 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
+
+User-agent: ClaudeBot
+Allow: /
 ```
 Ensure client-side JavaScript rendering does not hide key product specs behind click-events or accordions without underlying HTML tags.
+
+### Pillar 6: Businesses in ChatGPT (BizChatGPT), ChatGPT Wallet & "Making the AI Shortlist" (Retailgentic & Kyle Poyar Standards)
+The B2B and D2C buyer journey has fundamentally changed: buyers no longer browse 10 competitor websites or search Google for software. They prompt Claude or ChatGPT for a step-by-step workflow and buy whatever tools the model recommends (e.g. *"Claude told me to buy Cloudflare and Lovable, so I purchased immediately without comparing alternatives"*):
+
+1. **"Businesses in ChatGPT" (BizChatGPT Setup):**
+   - OpenAI’s merchant integration (the fusion of Google Merchant Center and Google Places for generative AI).
+   - *Claim Your Business Profile:* Verify domain ownership and claim your official brand entity.
+   - *Direct Datafeed Ingestion:* Upload structured CSV/JSON product feeds (SKUs, inventory status, exact pricing, ingredient lists) directly to ChatGPT.
+   - *The On-ChatGPT Brand Agent:* Deploy a native conversational agent within ChatGPT that answers pre-sale inquiries and guides buyers before they ever land on your web store.
+2. **ChatGPT Wallet & In-Stream Checkout:**
+   - As agentic commerce expands, buyers can store payment tokens directly inside ChatGPT Wallet. Optimizing datafeeds enables 1-click in-stream purchasing without external browser redirects.
+3. **Winning the "AI Shortlist":**
+   - AI models construct shortlists based on **Information Gain Scores** and independent consensus.
+   - To become the default recommendation in Perplexity, Claude, and ChatGPT:
+     - Publish un-gated, transparent pricing tables (LLMs heavily penalize sites that hide pricing behind "Book a Demo" forms).
+     - Structure content around clear, problem-solving entity triples (*[Brand Name] solves [Specific Bottleneck] for [Target ICP]*).
+     - Maintain active, positive brand sentiment across Reddit, GitHub, and independent review directories to win cross-web consensus.
 
 ---
 

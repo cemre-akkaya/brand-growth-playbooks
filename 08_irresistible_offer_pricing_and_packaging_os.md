@@ -63,10 +63,18 @@ Never sell a bare commodity. Build a grand slam bundle:
   - *Option 1 (Good):* Single unit at full retail price + shipping.
   - *Option 2 (Better - The Hero):* Buy 2, Get 1 Free + Free Shipping (Anchored as "Most Popular" — captured by 60% of buyers).
   - *Option 3 (Best):* 6-Pack VIP Subscription at 35% discount + exclusive gift.
-* **B2B SaaS / Services Tiering (The ACV Maximizer):**
-  - *Tier 1 (Core):* Standard software/service license.
-  - *Tier 2 (Pro - The Anchor):* Includes custom implementation sprint and dedicated account strategist.
-  - *Tier 3 (Enterprise):* Custom integrations, SLA guarantees, executive quarterly business reviews.
+* **B2B SaaS / Services Tiering & The Death of "Per-Seat" Pricing (Kyle Poyar / Metronome / HubSpot Standard):**
+  - *The Per-Seat SaaS Crisis:* Generative AI and autonomous agents replace human seats. If a modern software tool reduces an engineering or customer support team from 10 seats to 2, charging "per seat" cannibalizes the vendor's own revenue as their software improves.
+  - *The 3 Modern Outcome-Based Pricing Architectures:*
+    1. **Outcome-Based Pricing (HubSpot Model):** Pricing directly per resolved customer ticket, per qualified pipeline opportunity, or per closed workflow, aligning cost directly with tangible customer ROI.
+    2. **Platform Base + Credit Metering:** A stable platform subscription for governance and workflows, paired with transparent usage-based credit consumption for autonomous agent tasks.
+    3. **Performance Tiering:** Low entry fee + success fee based on verified cost reduction or incremental gross revenue.
+
+### Phase 3.1: The Contrarian "Anti-Sale" Offer Architecture (Katelyn Bourgoin Standard)
+During high-noise commercial windows (Black Friday, Cyber Week, End-of-Quarter clearance) where every competitor is spamming 20%–50% discount codes:
+* **The Pattern Interrupt:** Deploy an Anti-Sale campaign headlined: *"Do NOT buy our products today."*
+* **The Psychology:** Subverts expectations, instantly stops inbox scrolling, and breaks commercial cynicism.
+* **The Execution:** Explain that standard promotional discounts cheapen product value and create remorse. Direct users instead to an **exclusive waitlist for a New Year Vault Drop** or limited-batch release. Yields record-breaking email opt-in rates and conditions customers to buy at full retail price.
 
 ### Phase 4: Behavioral Pricing Typography & Willingness-to-Pay (WTP)
 Pricing is not just math; it is cognitive perception and psychological tolerance:

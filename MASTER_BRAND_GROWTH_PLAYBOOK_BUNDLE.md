@@ -213,6 +213,11 @@ Top operators **never touch ad spend, copy, or funnels before auditing unit econ
 7. **Post-Purchase Attribution Survey (Zero-Party Truth):**
    - Install a 1-question post-purchase survey on the order confirmation screen (Fairing / Kno Commerce): *"How did you first hear about us?"*
    - Cross-reference self-reported customer attribution against platform pixel reports to discover dark-social, podcast, creator, and word-of-mouth lift.
+8. **The "Activity vs. Outcomes" Audit (Avinash Kaushik / TMAI #535 Standard):**
+   - Exposes marketing's greatest operational vulnerability: buying **Activity** (CPMs, impressions, clicks, views) rather than **Outcomes** (incremental gross margin dollars, cash flow, repeat customer velocity).
+   - *The Amazon 63% Impression Scandal:* Amazon Advertising officially acknowledged that across search results, product pages, and category banners, **63% of billed impressions never actually appeared on a physical screen** (they were logged the millisecond an ad left the server, long before any human scrolled).
+   - Marketers celebrated when CTR rose from 0.10% to 0.27% while CPM jumped from $5 to $13.51, blind to the mathematical reality that they paid $2M for the exact same 8,000 customer orders.
+   - *Strategic Rule:* Never optimize for platform activity metrics. Audit only true business-level leverage: Net-New Customer Acquisition Cost (nCAC), blended MER, and total CM2 dollar volume.
 
 ### Phase 0.5: The Competitive Distinctiveness & Message Resonance Audit (Peep Laja / Wynter Standard)
 Before benchmarking features, audit brand distinctiveness and clarity against the top 3 rivals:
@@ -225,13 +230,18 @@ Before benchmarking features, audit brand distinctiveness and clarity against th
    - **Relevance:** Does the copy address the prospect's acute priority today, or does it sound like a generic benefit?
    - **Differentiation:** Does the copy give a compelling, logical reason to fire their existing solution?
 
-### Phase 1: The "Flaw Mine" Extraction (2-Star & 3-Star Audit)
-* Do not look at 1-star reviews (mostly shipping delays or angry rants) or 5-star reviews (often incentivized or generic).
-* Focus strictly on **2-star and 3-star reviews**. These come from thoughtful customers who wanted the product to work but hit a structural failure.
-* Cluster complaints into 3 buckets:
-  1. *Product Performance Gaps:* What did the product promise that it failed to deliver?
-  2. *Hidden Operational Costs:* Surprise fees, forced subscriptions, terrible customer support, difficult cancellation.
-  3. *Onboarding / Usability Friction:* Where did the user feel stupid, overwhelmed, or confused?
+### Phase 1: The "Flaw Mine" & Anti-Survivorship Bias Protocol (Avinash Kaushik / TMAI #230 Standard)
+* **The Survivorship Bias Trap:** Studying only the 0.001% winners (e.g., Airbnb, Wayfair, Gymshark on business podcasts) creates dangerous strategic delusions. Founders attribute their success to "passion and perseverance," ignoring that in that exact same category, 20,000 identical companies went bankrupt.
+* **The Competitor Failure Mode Teardown:** For every Wayfair, 68 direct competitors collapsed. True competitive intelligence requires studying **structural failure modes**:
+  - What killed the 25 competitors that died in this category?
+  - Was it positive Cash Conversion Cycles, rising return rates on oversized items, unhedged ad channel dependency, or high customer support overhead?
+* **The 2-Star & 3-Star Review Audit:**
+  - Do not look at 1-star reviews (mostly shipping delays or angry rants) or 5-star reviews (often incentivized or generic).
+  - Focus strictly on **2-star and 3-star reviews**. These come from thoughtful customers who wanted the product to work but hit a structural failure.
+  - Cluster complaints into 3 buckets:
+    1. *Product Performance Gaps:* What did the product promise that it failed to deliver?
+    2. *Hidden Operational Costs:* Surprise fees, forced subscriptions, terrible customer support, difficult cancellation.
+    3. *Onboarding / Usability Friction:* Where did the user feel stupid, overwhelmed, or confused?
 
 ### Phase 2: Creative & Messaging Intelligence (Meta Ad Library Longevity Audit)
 * Open the competitor’s Meta Ad Library.
@@ -982,11 +992,18 @@ Flow Trigger Hierarchy:
 
 ### Flow 9: Lapsed Buyer Winback Flow (3–4 Emails + 1 SMS)
 * **Trigger:** Placed Order 90–120 Days Ago (dependent on buying cycle).
+* **The "10% Off" Winback Fallacy (Max Sturtevant / The Inbox Testing Standard):**
+  - Most brands default to sending a generic *"We miss you, take 10% off"* code. A/B testing on thousands of churned customers reveals this is the lowest-performing offer in retention.
+  - *Why It Fails:* Lapsed buyers already know your product and pricing. A 10% discount is psychologically trivial and fails to overcome inertia, while needlessly slashing margins on the customers who would have repurchased anyway.
+  - *The 3 High-Converting Winback Offer Frameworks:*
+    1. **The High-Perceived-Value Gift-With-Purchase (GWP):** *"Restock your routine this weekend $\rightarrow$ We'll slip our new full-size bestselling balm into your box for $0."* Converts at **$2.4\times$ higher revenue per recipient** than percentage discounts while preserving full-price retail perception.
+    2. **The "Vault" or Formula Innovation Pivot:** *"A lot has changed since your last order. Here's how we re-engineered our formula based on 1,000 customer reviews."* Re-hooks curiosity rather than relying on price bribery.
+    3. **The Tiered Restock Bundle:** Offering a 3-pack or complete routine bundle with tiered free gifts rather than discounting single units.
 * **Architecture:**
-  - **Email 1:** Emotional reconnection: *"We've missed you"* + What's new (new product variants, updated formulas).
-  - *Wait 7 Days:* **SMS 1:** Reactivation discount: *"Take 15% off your next restock with code BACK15"*.
-  - *Wait 3 Days:* **Email 2:** Deep dive into top customer favorite launched since their last visit.
-  - *Wait 3 Days:* **Email 3:** Last chance reactivation discount before profile sunsetting.
+  - **Email 1:** Emotional reconnection: *"A quick update since your last visit"* + What's new (improved formula, new companion products).
+  - *Wait 5 Days:* **Email 2:** The Value-Add Incentive: Free full-size gift or exclusive vault access unlocked on restock.
+  - *Wait 4 Days:* **SMS 1:** Frictionless 1-tap restock alert (*"Quick restock: Tap here to claim your free gift before warehouse cutoff"*).
+  - *Wait 3 Days:* **Email 3:** Last chance notice before profile sunsetting and VIP perks expiration.
 
 ### Flow 10: Automated Sunset & Deliverability Shield Flow (1 Email)
 * **Trigger:** Has not opened an email in the past 120–150 days.
@@ -1538,10 +1555,18 @@ Never sell a bare commodity. Build a grand slam bundle:
   - *Option 1 (Good):* Single unit at full retail price + shipping.
   - *Option 2 (Better - The Hero):* Buy 2, Get 1 Free + Free Shipping (Anchored as "Most Popular" — captured by 60% of buyers).
   - *Option 3 (Best):* 6-Pack VIP Subscription at 35% discount + exclusive gift.
-* **B2B SaaS / Services Tiering (The ACV Maximizer):**
-  - *Tier 1 (Core):* Standard software/service license.
-  - *Tier 2 (Pro - The Anchor):* Includes custom implementation sprint and dedicated account strategist.
-  - *Tier 3 (Enterprise):* Custom integrations, SLA guarantees, executive quarterly business reviews.
+* **B2B SaaS / Services Tiering & The Death of "Per-Seat" Pricing (Kyle Poyar / Metronome / HubSpot Standard):**
+  - *The Per-Seat SaaS Crisis:* Generative AI and autonomous agents replace human seats. If a modern software tool reduces an engineering or customer support team from 10 seats to 2, charging "per seat" cannibalizes the vendor's own revenue as their software improves.
+  - *The 3 Modern Outcome-Based Pricing Architectures:*
+    1. **Outcome-Based Pricing (HubSpot Model):** Pricing directly per resolved customer ticket, per qualified pipeline opportunity, or per closed workflow, aligning cost directly with tangible customer ROI.
+    2. **Platform Base + Credit Metering:** A stable platform subscription for governance and workflows, paired with transparent usage-based credit consumption for autonomous agent tasks.
+    3. **Performance Tiering:** Low entry fee + success fee based on verified cost reduction or incremental gross revenue.
+
+### Phase 3.1: The Contrarian "Anti-Sale" Offer Architecture (Katelyn Bourgoin Standard)
+During high-noise commercial windows (Black Friday, Cyber Week, End-of-Quarter clearance) where every competitor is spamming 20%–50% discount codes:
+* **The Pattern Interrupt:** Deploy an Anti-Sale campaign headlined: *"Do NOT buy our products today."*
+* **The Psychology:** Subverts expectations, instantly stops inbox scrolling, and breaks commercial cynicism.
+* **The Execution:** Explain that standard promotional discounts cheapen product value and create remorse. Direct users instead to an **exclusive waitlist for a New Year Vault Drop** or limited-batch release. Yields record-breaking email opt-in rates and conditions customers to buy at full retail price.
 
 ### Phase 4: Behavioral Pricing Typography & Willingness-to-Pay (WTP)
 Pricing is not just math; it is cognitive perception and psychological tolerance:
@@ -1858,8 +1883,28 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
+
+User-agent: ClaudeBot
+Allow: /
 ```
 Ensure client-side JavaScript rendering does not hide key product specs behind click-events or accordions without underlying HTML tags.
+
+### Pillar 6: Businesses in ChatGPT (BizChatGPT), ChatGPT Wallet & "Making the AI Shortlist" (Retailgentic & Kyle Poyar Standards)
+The B2B and D2C buyer journey has fundamentally changed: buyers no longer browse 10 competitor websites or search Google for software. They prompt Claude or ChatGPT for a step-by-step workflow and buy whatever tools the model recommends (e.g. *"Claude told me to buy Cloudflare and Lovable, so I purchased immediately without comparing alternatives"*):
+
+1. **"Businesses in ChatGPT" (BizChatGPT Setup):**
+   - OpenAI’s merchant integration (the fusion of Google Merchant Center and Google Places for generative AI).
+   - *Claim Your Business Profile:* Verify domain ownership and claim your official brand entity.
+   - *Direct Datafeed Ingestion:* Upload structured CSV/JSON product feeds (SKUs, inventory status, exact pricing, ingredient lists) directly to ChatGPT.
+   - *The On-ChatGPT Brand Agent:* Deploy a native conversational agent within ChatGPT that answers pre-sale inquiries and guides buyers before they ever land on your web store.
+2. **ChatGPT Wallet & In-Stream Checkout:**
+   - As agentic commerce expands, buyers can store payment tokens directly inside ChatGPT Wallet. Optimizing datafeeds enables 1-click in-stream purchasing without external browser redirects.
+3. **Winning the "AI Shortlist":**
+   - AI models construct shortlists based on **Information Gain Scores** and independent consensus.
+   - To become the default recommendation in Perplexity, Claude, and ChatGPT:
+     - Publish un-gated, transparent pricing tables (LLMs heavily penalize sites that hide pricing behind "Book a Demo" forms).
+     - Structure content around clear, problem-solving entity triples (*[Brand Name] solves [Specific Bottleneck] for [Target ICP]*).
+     - Maintain active, positive brand sentiment across Reddit, GitHub, and independent review directories to win cross-web consensus.
 
 ---
 
