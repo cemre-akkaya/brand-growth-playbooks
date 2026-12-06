@@ -60,6 +60,29 @@ Top operators **never touch ad spend, copy, or funnels before auditing unit econ
    - Marketers celebrated when CTR rose from 0.10% to 0.27% while CPM jumped from $5 to $13.51, blind to the mathematical reality that they paid $2M for the exact same 8,000 customer orders.
    - *Strategic Rule:* Never optimize for platform activity metrics. Audit only true business-level leverage: Net-New Customer Acquisition Cost (nCAC), blended MER, and total CM2 dollar volume.
 
+### Phase 0.2: The "Two Clocks" Measurement Architecture (Avinash Kaushik / TMAI #537 Standard)
+Incrementality is truth, yet you cannot kill Last-Click or Multi-Touch Attribution (MTA) because of **clock-speed mismatch** — the delta between **Time to Insight** (how long a methodology needs for statistical confidence) and **Time to Action** (how long the business can wait before deciding).
+* **The Golden Law:** *Use the strongest methodology whose Time to Insight fits inside the Time to Action. Raise the standard of proof as decision size, duration, and irreversibility increase.*
+* **The 3 Decisions × 2 Clocks Matrix:**
+  1. **Optimize (Milliseconds $\rightarrow$ Monthly):** Bids, pacing, creative rotation, in-quarter budget shifts. Let platform AI handle real-time bidding and creative rotation (humans decide what enters the pool via Creative Pre-Testing; AI decides what runs). Judge monthly via **MTA across Owned + Earned + Paid** (*Platforms report; MTA referees*).
+  2. **Allocate (Quarterly):** Cross-channel reallocation (Meta vs. YouTube vs. Search). Channel-Silo lift studies (e.g., Meta Conversion Lift) only answer *"more or less inside Meta"*, never *"Meta vs. YouTube."* Use **xStack incrementality experiments (4–16 weeks)** for cross-channel allocation.
+  3. **Invest (Annual / CFO Planning):** Answering *"What happens if Marketing gets 15% less next year?"* requires **Portfolio Incrementality (MMM, 6–18 months)** with marginal **response curves** (what the *worst/last 15% of dollars* deliver, not average ROAS) and mandatory **"Trust, but Verify"** holdout experiments. Never calibrate MMM with attribution (*"calibrating chickens with cats"*).
+* **Spend-Tier Measurement Guardrails:**
+  - **<\$1M/yr media spend:** Platform AI + cross-channel MTA.
+  - **Low millions:** Add free Channel-Silo lift experiments on top channels.
+  - **High millions:** Add paid xStack geo/holdout experiments.
+  - **\$25M–\$35M+/quarter:** Add MMM with Trust-but-Verify. Be deeply skeptical of "real-time MMM" or MMM vendors pitching <\$10M spend accounts; redeploy that analytics fee into media and creative.
+* **Incentive Rule:** *Always pay teams—and especially agencies—on slow clocks (quarterly/annual incrementality), never on fast platform ROAS.*
+
+### Phase 0.3: B2B SaaS Growth & "SaaSpocalypse" Benchmarks (Kyle Poyar / ChartMogul 2,755-Company Study)
+When auditing B2B SaaS markets in the AI era, separate narrative panic from actual cohort data:
+* **Attention Crisis, Not Churn Collapse:** Empirical data across 2,755 SaaS companies shows **GRR and NRR remain flat YoY** — customers are not "vibecoding" replacements for mission-critical software. The slowdown is a **new customer acquisition crisis** (net-new customer additions down 15%–25% YoY; e.g., HubSpot held 101% NRR while net-new adds fell 51%).
+* **Deal Size Determines Survival (Mouse vs. Rabbit vs. Deer Hunters):**
+  - **Mouse Hunters (<\$30/mo):** Top-quartile GRR 63%, NRR 74%; top-quartile growth collapsed from 52% $\rightarrow$ 23%.
+  - **Rabbit Hunters (\$30–\$299/mo):** Top-quartile GRR 69%, NRR 87%.
+  - **Deer Hunters (\$300–\$2,999/mo):** Top-quartile GRR 82%, NRR 100%; growing **2.5x faster** (57% top-quartile YoY growth).
+* **The 4 Strategic Paths for B2B SaaS:** (1) *Stay the Course* (20%+ growth / 20%+ profit + AI partnerships), (2) *PE-Style High Margin* (10%+ growth / 40–50%+ profit, cede low end, add services for stickier deals), (3) *AI Offensive* (30%+ growth / break-even, aggressively lock in AI revenue), or (4) *Full AI Pivot* (100%+ AI growth while legacy product sunsets). Shipping used to be the moat; now **distribution** is.
+
 ### Phase 0.5: The Competitive Distinctiveness & Message Resonance Audit (Peep Laja / Wynter Standard)
 Before benchmarking features, audit brand distinctiveness and clarity against the top 3 rivals:
 1. **The "Strip the Logo" Blind Brand Test:**

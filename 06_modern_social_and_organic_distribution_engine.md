@@ -89,6 +89,12 @@ Your social profile is not an art gallery; it is a **high-converting landing pag
 └──────────────────────────────┴──────────────────────────────────────────────┘
 ```
 
+### The "Save-to-Action" Economy (Meta Muse & AI DM Agents)
+With Meta launching **Muse** (its personal AI agent inside Instagram DMs) to organize users' **Saved posts** directly into travel itineraries, grocery/shopping lists, and curated purchase collections, **"Save Rate"** has surpassed likes as the highest-intent organic social signal:
+* **Engineer Save-Worthy Utility:** Structure Reels and carousels so they function as bookmarkable artifacts (ingredient lists, step-by-step routines, shopping checklists, packing/travel guides) that an AI DM agent can cleanly parse into a buying list.
+* **Include Explicit Machine-Readable Text:** Put exact product names, SKUs, and step numbers in captions and on-screen text overlays so DM agents accurately pull your brand into user shopping lists.
+* **B2B Attribution Warning (LinkedIn):** Vanity metrics (impressions, likes, followers) serve influencers, not founders—and ~40% of LinkedIn posts are now AI-generated noise. Track only two B2B founder numbers: (1) which exact post, DM, or comment originated each closed client, and (2) the time/cash investment required to acquire them.
+
 ---
 
 ## 5. The Drop-in Agent Prompt (Copy & Paste)

@@ -76,6 +76,12 @@ During high-noise commercial windows (Black Friday, Cyber Week, End-of-Quarter c
 * **The Psychology:** Subverts expectations, instantly stops inbox scrolling, and breaks commercial cynicism.
 * **The Execution:** Explain that standard promotional discounts cheapen product value and create remorse. Direct users instead to an **exclusive waitlist for a New Year Vault Drop** or limited-batch release. Yields record-breaking email opt-in rates and conditions customers to buy at full retail price.
 
+### Phase 3.2: Effort Justification & Earned Lock-In Mechanics (Katelyn Bourgoin / Why We Buy Standard)
+**Core Formula:** $\text{Effort Invested} \rightarrow \text{Increased Perceived Value of the Outcome}$. Distinct from the Sunk Cost Fallacy or IKEA Effect, **Effort Justification** drives *post-purchase rationalization*—buyers convince themselves their purchase was smart so their effort/investment wasn't wasted:
+1. **Paid Membership Lock-In (The Costco Mechanic):** Charging an upfront annual membership fee isn't merely revenue—it is a psychological moat. Once a buyer pays to join, they feel compelled to consolidate spend with you to justify the fee.
+2. **Earned Progress & Streaks (The Duolingo Mechanic):** Turn routine product usage or onboarding into visible streaks, levels, or milestones so churning feels like throwing away earned progress.
+3. **Tangible Completion Credentials (Solving 90% Course/Onboarding Drop-Off):** Offer a completion certificate, audit badge, or milestone unlock at the end of onboarding or training. It gives buyers a tangible target to push through low-motivation dips and creates an emotional high right before you ask for a testimonial or case study.
+
 ### Phase 4: Behavioral Pricing Typography & Willingness-to-Pay (WTP)
 Pricing is not just math; it is cognitive perception and psychological tolerance:
 1. **The Elimination of Dots & Trailing Zeros (Coulter & Norberg Principle):**
@@ -113,6 +119,9 @@ Move beyond passive, generic 30-day return policies. Deploy calculated risk reve
 4. **The Implied / Performance Guarantee:**
    - *"You pay a base setup cost, and our compensation is tied directly to incremental revenue above your baseline. If you don't make money, we don't get paid."*
    - *Best for:* Growth agencies, media buying contracts, and revenue-share partnerships.
+5. **The Contract-Backed Quantified Savings Offer (Zipher / Enterprise Cost-Cut Model):**
+   - *"We cut your cloud/infrastructure/ad waste by 25%–40% within 14 days—verifiable directly on your next vendor invoice—written into your first contract."*
+   - *Best for:* B2B SaaS, AI infrastructure, and cost-optimization consultancies selling to skeptical CFOs. Sell one buyer-verifiable number on a fixed clock rather than vague "efficiency gains."
 
 ### Phase 6: The M-A-G-I-C Offer Naming Framework & Scarcity Engineering (Hormozi Method)
 

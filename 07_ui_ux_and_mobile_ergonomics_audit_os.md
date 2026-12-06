@@ -84,6 +84,13 @@ Audit every digital touchpoint against the 10 most critical heuristic conversion
 | **9. Aesthetic-Usability Effect** | Users perceive aesthetically pleasing, well-spaced design as significantly easier to use and inherently more trustworthy. | Enforce consistent 8px spatial grid systems, clean typographic hierarchy, and generous whitespace. High design elevates pricing power. |
 | **10. Goal-Gradient Effect** | People accelerate their efforts as they perceive themselves getting closer to reaching a goal. | Pre-fill checkout progress meters with the first step already marked complete (*"Step 1: Items Reserved ✓"*) to trigger psychological completion drive. |
 
+### Phase 5.1: Precision Design Vocabulary for AI-Assisted UI Prototyping (Demand Curve #355 Standard)
+When using AI models to prototype landing pages, PDPs, or SaaS interfaces, vague outcome prompts (*"Make it feel premium"*, *"Make the cards feel alive"*, *"Make it pop"*) cause models to regress to generic gradients and rounded cards.
+* **Use Exact Technical Taxonomy:** Specify concrete motion physics and component patterns so the model builds what you actually envision:
+  - *Weak prompt:* "Make the product cards feel smooth and alive."
+  - *Precision prompt:* "Stagger the card entrances 40ms apart with `ease-out` spring physics, sticky bottom action bar with 52px tap targets, and inline real-time field validation."
+* **Core Reference Libraries:** Keep `animations.dev/vocabulary` (entrances, exits, easing, spring physics, scroll triggers) and `component.gallery` (60 standardized UI components across 95 design systems) open during design reviews and AI prompting sprints.
+
 ---
 
 ## 4. The Drop-in Agent Prompt (Copy & Paste)

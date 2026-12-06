@@ -63,6 +63,11 @@ Amateur brands try to speak to 3 different customer avatars at once (*"Great for
 * **The Law of Extreme Focus:** When you "niche-maxx" down to one hyper-specific ICP facing one acute problem, your Before-and-After contrast feels like a documentary of their exact life.
 * **Conversion Impact:** Highlighting a single customer profile with radical precision regularly produces **$2.5\times–4\times$ higher conversion rates** than generic multi-avatar positioning.
 
+#### 4. Lateral Habit Reframing: "If You Can't Win the Argument, Move the Habit" (Demand Curve Standard)
+When your product challenges a deeply ingrained customer habit or cultural norm, arguing directly (*"Your current way is silly / our fabric breathes 30% better"*) triggers immediate ego defense — buyers paid for that habit and will rationalize it.
+* **The Lateral Transplant Mechanic:** Take the exact same overkill habit and move it into an unrelated everyday context where nobody has an ego invested, making the absurdity self-evident without making a single arguable claim.
+* **Benchmark Example (Ocean & San):** Instead of lecturing casual weekend cyclists that wearing tight pro race kits to a 12 mph coffee ride looks ridiculous, the ad shows a man in a full Grand Prix Nomex fire suit driving an open Jeep to get a latte. Zero dialogue, zero stats—just the tagline: *"Not every ride needs a race kit."* The viewer laughs first, then realizes *they* are the guy in the Jeep.
+
 ### Phase 2: April Dunford's Positioning Architecture (*Obviously Awesome* & *Sales Pitch*)
 Before drafting slogans or launching ads, define the 5 structural positioning pillars and translate them into a high-converting narrative pitch:
 

@@ -96,8 +96,10 @@ The B2B and D2C buyer journey has fundamentally changed: buyers no longer browse
    - *Claim Your Business Profile:* Verify domain ownership and claim your official brand entity.
    - *Direct Datafeed Ingestion:* Upload structured CSV/JSON product feeds (SKUs, inventory status, exact pricing, ingredient lists) directly to ChatGPT.
    - *The On-ChatGPT Brand Agent:* Deploy a native conversational agent within ChatGPT that answers pre-sale inquiries and guides buyers before they ever land on your web store.
-2. **ChatGPT Wallet & In-Stream Checkout:**
+2. **ChatGPT Wallet, Third-Party Ad Access & In-Stream Checkout:**
    - As agentic commerce expands, buyers can store payment tokens directly inside ChatGPT Wallet. Optimizing datafeeds enables 1-click in-stream purchasing without external browser redirects.
+   - **Empirical Proof (2026 BFCM Data):** During the record \$13.1B (+11% YoY) Black Friday 2026 online shopping surge, Adobe Analytics reported that **visits from AI chatbots and AI browsers converted 68% better YoY**—confirming agentic traffic is the highest-intent channel in modern commerce.
+   - **ChatGPT Ads Third-Party Ecosystem:** OpenAI now enables third-party app access (e.g., HubSpot and partner marketing platforms) for ChatGPT Ads by default. Audit team permissions and integrate ChatGPT Ads attribution alongside your CRM funnel.
 3. **Winning the "AI Shortlist":**
    - AI models construct shortlists based on **Information Gain Scores** and independent consensus.
    - To become the default recommendation in Perplexity, Claude, and ChatGPT:
