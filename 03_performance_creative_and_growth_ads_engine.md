@@ -139,6 +139,20 @@ As Google migrates Search to AI Max and Display to Demand Gen, Meta consolidates
 2. **Feed Business Outcomes, Not Activity Events:** Never optimize ad platforms for raw form fills, leads, or clicks — if 50% of leads are junk, you train the AI to buy junk. Integrate CRM offline conversion APIs (CAPI / Enhanced Conversions) to pass back **qualified SQLs, closed-won revenue, and net-new customer margin**.
 3. **The Pre-Campaign 3-Step Off-Channel Audit:** Before launching any new campaign sprint: (a) interview 5 recent buyers on their exact purchase trigger and alternatives weighed, (b) verify ad hooks and landing pages mirror their literal vocabulary, and (c) audit conversion events to confirm platforms optimize strictly for profitable outcomes.
 
+### Phase 9: B2B on Meta Playbook (Clay's \$10 CPL Standard — Kyle Poyar)
+Most B2B teams overpay on LinkedIn because they treat Meta like broad consumer targeting. Clay inverted this to generate **\$10 Meta CPLs vs. \$25 on LinkedIn** using a 4-part ABM-on-Meta engine:
+1. **Personal-Email CRM Match Rate Engine:** Enrich Tier-1 target CRM accounts with **personal email addresses** before uploading Custom Audiences—lifting Meta match rates from **20% $\rightarrow$ 50%–80%**. Auto-exclude existing customers, employees, competitors, and agencies (eliminating ~20% wasted spend). Pair with 1% Lookalikes and CAPI feeding **50+ events per 7 days**, graduating optimization progressively downstream: `SQLs` $\rightarrow$ `Meetings Booked` $\rightarrow$ `Pipeline Opps` $\rightarrow$ `Closed-Won`.
+2. **The 70 / 20 / 10 B2B Offer Mix:**
+   - **70% High-Intent Webinars:** Live/interactive sessions where high watch-time directly predicts close rate.
+   - **20% Direct Demo Requests:** Capture in-market demand cleanly—never offer gift-with-demo bribes that flood sales calendars with freebie hunters.
+   - **10% Personalized Interactive Lead Magnets:** Automated diagnostic tools (e.g., a domain-specific ABM grader) that deliver instant account-level value.
+3. **Employee-Led Organic-Style Creative:** Cut 30–60s employee-led videos directly from authentic organic shoots paired with sharp ~50-word statics—bypassing corporate ad blindness.
+4. **1-Hour Speed-to-Lead Territory Routing:** Cap reps at **45–60 target accounts each** and enforce a **<1-hour outbound call/follow-up SLA** armed with AI-enriched account and webinar context.
+
+### Phase 10: AI Creative QA Gate & Platform Policy Guardrails (Demand Curve #356)
+* **The "Slow Down to Speed Up" AI QA Gate:** Generative AI compresses creative *production* time, **not** quality assurance. Enforce a mandatory human QA gate (copy accuracy, hallucination/artifact check, unoccluded CTAs, brand compliance) before any AI-produced ad receives budget. Shipping unreviewed AI variations burns \$5K+ on sloppy execution and produces zero valid creative learnings.
+* **Meta 28-Day Value Optimization & EU DSA Verification:** App advertisers with longer payback windows should test **Meta's 28-Day Value Optimization** to capture delayed LTV events; all brands advertising in Europe must pre-verify advertiser identity and landing-page claims ahead of **EU DSA scam-ad verification tightening** to prevent abrupt delivery freezes.
+
 ---
 
 ## 4. The Drop-in Agent Prompt (Copy & Paste)

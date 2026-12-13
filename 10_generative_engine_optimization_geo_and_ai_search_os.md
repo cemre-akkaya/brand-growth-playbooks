@@ -106,6 +106,9 @@ The B2B and D2C buyer journey has fundamentally changed: buyers no longer browse
      - Publish un-gated, transparent pricing tables (LLMs heavily penalize sites that hide pricing behind "Book a Demo" forms).
      - Structure content around clear, problem-solving entity triples (*[Brand Name] solves [Specific Bottleneck] for [Target ICP]*).
      - Maintain active, positive brand sentiment across Reddit, GitHub, and independent review directories to win cross-web consensus.
+4. **Agentic Commerce Proof & 2027+ Personal Search Agents (Meta Muse & Google Search Roadmap):**
+   - **Meta Muse Shopping Proof:** Meta's Q3 2026 earnings disclosed that **>25% of Muse users now shop directly through Muse**, spending **>\$200 on average**. Because agent-assisted visits are frequently miscounted as standard human web traffic, implement dedicated AI-agent telemetry (e.g., Profound) to isolate agent conversion paths and revenue share.
+   - **Google Search Personal AI Agent (2027+ Roadmap):** Google Search head Liz Reid outlined Google's transition from query-response search into a **stateful personal AI agent** acting directly on stored user preferences—making machine-readable merchant feeds, un-gated pricing, and third-party entity consensus non-negotiable for discovery.
 
 ---
 

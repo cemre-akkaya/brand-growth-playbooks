@@ -233,6 +233,17 @@ Incrementality is truth, yet you cannot kill Last-Click or Multi-Touch Attributi
   - **\$25M–\$35M+/quarter:** Add MMM with Trust-but-Verify. Be deeply skeptical of "real-time MMM" or MMM vendors pitching <\$10M spend accounts; redeploy that analytics fee into media and creative.
 * **Incentive Rule:** *Always pay teams—and especially agencies—on slow clocks (quarterly/annual incrementality), never on fast platform ROAS.*
 
+### Phase 0.2.1: CPiS (Cost Per Incremental Sale) & The xStack Cheat Code (Avinash Kaushik / TMAI #536 Standard)
+Platform-reported **Attributable CPS (Cost Per Sale)** routinely hides massive budget waste when channels harvest existing demand rather than creating net-new buyers:
+* **The \$90 vs. \$1,034 Reality Check:** A campaign reporting **\$90 attributable CPS** (beating a \$120 target across 10,000 reported orders) revealed a true Meta Conversion Lift Study **CPiS (Cost Per Incremental Sale) of \$1,034**—only 870 orders were genuinely incremental, while 9,130 would have occurred without the ad spend.
+* **The xStack Cross-Channel Cheat Code (No Expensive 4-Cell Test Required):** To expose cross-channel overlap without funding a complex 4-cell factorial experiment:
+  1. **Run 2 Free Platform Lift Studies:** Measure solo lift per channel (e.g., TikTok solo at \$100K = 750 incremental orders / **\$133 CPiS**; Google solo at \$100K = 400 incremental orders / **\$250 CPiS**).
+  2. **Run 1 Combined Geo Holdout (Both ON vs. Both OFF):** Measure joint incremental output across both channels simultaneously (e.g., 1,000 combined incremental orders instead of 1,150—exposing 150 overlapping orders claimed by both).
+  3. **Compute Marginal xStack CPiS:**
+     - *Google on top of TikTok:* $1{,}000 - 750 = 250$ marginal orders $\rightarrow$ $\$100\text{K} / 250 =$ **\$400 marginal CPiS** (**cut/reallocate**).
+     - *TikTok on top of Google:* $1{,}000 - 400 = 600$ marginal orders $\rightarrow$ $\$100\text{K} / 600 =$ **\$167 marginal CPiS** (**scale**).
+  4. **Optimize the Split:** Shift budget iteratively toward the lower marginal CPiS channel (e.g., \$125K TikTok / \$75K Google) or run a **Mixture Experiment** (testing 0 / 25 / 37.5 / 50 / 62.5 / 75 / 100% splits) to map exact diminishing-returns curves.
+
 ### Phase 0.3: B2B SaaS Growth & "SaaSpocalypse" Benchmarks (Kyle Poyar / ChartMogul 2,755-Company Study)
 When auditing B2B SaaS markets in the AI era, separate narrative panic from actual cohort data:
 * **Attention Crisis, Not Churn Collapse:** Empirical data across 2,755 SaaS companies shows **GRR and NRR remain flat YoY** — customers are not "vibecoding" replacements for mission-critical software. The slowdown is a **new customer acquisition crisis** (net-new customer additions down 15%–25% YoY; e.g., HubSpot held 101% NRR while net-new adds fell 51%).
@@ -407,6 +418,20 @@ Amateur brands try to speak to 3 different customer avatars at once (*"Great for
 When your product challenges a deeply ingrained customer habit or cultural norm, arguing directly (*"Your current way is silly / our fabric breathes 30% better"*) triggers immediate ego defense — buyers paid for that habit and will rationalize it.
 * **The Lateral Transplant Mechanic:** Take the exact same overkill habit and move it into an unrelated everyday context where nobody has an ego invested, making the absurdity self-evident without making a single arguable claim.
 * **Benchmark Example (Ocean & San):** Instead of lecturing casual weekend cyclists that wearing tight pro race kits to a 12 mph coffee ride looks ridiculous, the ad shows a man in a full Grand Prix Nomex fire suit driving an open Jeep to get a latte. Zero dialogue, zero stats—just the tagline: *"Not every ride needs a race kit."* The viewer laughs first, then realizes *they* are the guy in the Jeep.
+
+#### 5. Absurd Alternatives Anchoring (Shlomo Genchin / Demand Curve #356 Standard)
+When prospects compare your price against cheap category commodities, hijack the comparison frame before quoting your price:
+* **The Escalation Mechanic:** List increasingly ridiculous workarounds to solve the customer's exact pain (e.g., *soundproof your entire house, live in a human hamster ball, relocate to Antarctica, buy a private island*) before presenting your product as the lone sane option.
+* **Price Anchor Shift:** Reframing the alternative set moves the buyer's subconscious price anchor from *\$59 vs. \$89 competitors* to *\$59 vs. \$40,000*, collapsing price resistance through humor and contrast.
+
+#### 6. Specific Identity × Specific Problem Callouts ("Specificity Is Proof" — Demand Curve #356)
+Generic personas (*"busy managers"*, *"small business owners"*) trigger scroll blindness. Calling out the exact intersection of micro-identity and acute operational friction triggers the **cocktail-party name reflex**:
+* **Execution Formula:** Name the exact role + the exact recurring headache in the first line (e.g., *"For the office manager rebuilding the entire shift schedule every time someone calls in sick"*).
+* **Why It Converts:** Hyper-specificity proves insider domain intimacy faster than any credential badge or case study list—prospects immediately assume anyone who describes their problem that precisely must know how to solve it.
+
+#### 7. Symptom vs. Root-Cause Reframing (Katelyn Bourgoin / Focusing Illusion — Zocdoc Pattern)
+Buyers naturally fixate on the surface symptom they feel daily (the Focusing Illusion), causing competitors to fight commodity feature wars over the symptom:
+* **The Reframe Move:** Expose the hidden structural root cause underneath the symptom (e.g., patients obsess over *long doctor wait times* $\rightarrow$ root cause is *patients have zero market power or scheduling visibility* $\rightarrow$ positioning shift: *"See open doctors and choose"*). Owning the root cause makes rival feature checklists irrelevant.
 
 ### Phase 2: April Dunford's Positioning Architecture (*Obviously Awesome* & *Sales Pitch*)
 Before drafting slogans or launching ads, define the 5 structural positioning pillars and translate them into a high-converting narrative pitch:
@@ -647,6 +672,20 @@ As Google migrates Search to AI Max and Display to Demand Gen, Meta consolidates
 2. **Feed Business Outcomes, Not Activity Events:** Never optimize ad platforms for raw form fills, leads, or clicks — if 50% of leads are junk, you train the AI to buy junk. Integrate CRM offline conversion APIs (CAPI / Enhanced Conversions) to pass back **qualified SQLs, closed-won revenue, and net-new customer margin**.
 3. **The Pre-Campaign 3-Step Off-Channel Audit:** Before launching any new campaign sprint: (a) interview 5 recent buyers on their exact purchase trigger and alternatives weighed, (b) verify ad hooks and landing pages mirror their literal vocabulary, and (c) audit conversion events to confirm platforms optimize strictly for profitable outcomes.
 
+### Phase 9: B2B on Meta Playbook (Clay's \$10 CPL Standard — Kyle Poyar)
+Most B2B teams overpay on LinkedIn because they treat Meta like broad consumer targeting. Clay inverted this to generate **\$10 Meta CPLs vs. \$25 on LinkedIn** using a 4-part ABM-on-Meta engine:
+1. **Personal-Email CRM Match Rate Engine:** Enrich Tier-1 target CRM accounts with **personal email addresses** before uploading Custom Audiences—lifting Meta match rates from **20% $\rightarrow$ 50%–80%**. Auto-exclude existing customers, employees, competitors, and agencies (eliminating ~20% wasted spend). Pair with 1% Lookalikes and CAPI feeding **50+ events per 7 days**, graduating optimization progressively downstream: `SQLs` $\rightarrow$ `Meetings Booked` $\rightarrow$ `Pipeline Opps` $\rightarrow$ `Closed-Won`.
+2. **The 70 / 20 / 10 B2B Offer Mix:**
+   - **70% High-Intent Webinars:** Live/interactive sessions where high watch-time directly predicts close rate.
+   - **20% Direct Demo Requests:** Capture in-market demand cleanly—never offer gift-with-demo bribes that flood sales calendars with freebie hunters.
+   - **10% Personalized Interactive Lead Magnets:** Automated diagnostic tools (e.g., a domain-specific ABM grader) that deliver instant account-level value.
+3. **Employee-Led Organic-Style Creative:** Cut 30–60s employee-led videos directly from authentic organic shoots paired with sharp ~50-word statics—bypassing corporate ad blindness.
+4. **1-Hour Speed-to-Lead Territory Routing:** Cap reps at **45–60 target accounts each** and enforce a **<1-hour outbound call/follow-up SLA** armed with AI-enriched account and webinar context.
+
+### Phase 10: AI Creative QA Gate & Platform Policy Guardrails (Demand Curve #356)
+* **The "Slow Down to Speed Up" AI QA Gate:** Generative AI compresses creative *production* time, **not** quality assurance. Enforce a mandatory human QA gate (copy accuracy, hallucination/artifact check, unoccluded CTAs, brand compliance) before any AI-produced ad receives budget. Shipping unreviewed AI variations burns \$5K+ on sloppy execution and produces zero valid creative learnings.
+* **Meta 28-Day Value Optimization & EU DSA Verification:** App advertisers with longer payback windows should test **Meta's 28-Day Value Optimization** to capture delayed LTV events; all brands advertising in Europe must pre-verify advertiser identity and landing-page claims ahead of **EU DSA scam-ad verification tightening** to prevent abrupt delivery freezes.
+
 ---
 
 ## 4. The Drop-in Agent Prompt (Copy & Paste)
@@ -816,6 +855,12 @@ Standard e-commerce pop-ups convert at a dismal 2%–3%. By engineering high-con
 3. **Price Typography & Cognitive Friction Elimination:**
    - **Remove all decimal points and trailing zeros:** Write **`$49`** or **`49 AED`**, never **`$49.00`** or **`49.00 AED`**.
    - Shorter character length and fewer phonological syllables in the brain directly reduce perceived price magnitude.
+4. **The Sludge vs. Good Friction Audit (Katelyn Bourgoin / Behavioral Economics):**
+   - **Purge Toxic "Sludge":** Audit and eliminate malicious friction designed to trap buyers (hidden rebates, buried cancellation flows, surprise auto-renewals). Sludge inflates short-term retention metrics while permanently destroying trust, LTV, and referrals—adopt proactive renewal reminders (SparkToro model).
+   - **Deploy Calibrated "Good Friction":** Not all friction hurts conversion. High-ticket offers (e.g., \$100K engagements) *lose* trust with reckless 1-click checkout. Use **multi-step forms** (+10%+ conversion vs. single-step because perceived effort per step is tiny) and **gamified pop-ups** (spin-to-win ~2x opt-in rate) where micro-effort builds psychological commitment.
+5. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
+   - **The Lift:** Configure onsite AI chat assistants to **ask for the visitor's first name** at chat start (never creepily auto-pull full name + surname from account records) and use it naturally. Empirical testing shows **+15.1% purchase intent** and **+35.5% email opt-in**.
+   - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**.
 
 ### Phase 7: Prioritizing the Experiment Backlog (PIE Framework)
 Score every potential test from 1 to 10:
@@ -1143,6 +1188,9 @@ You cannot achieve 50%+ open rates with a bloated list of dead subscribers:
     - *Email 1 (Emotional Re-Hook):* *"Are we breaking up?"* or *"Should we stop emailing you?"* (Offers 1-click preference center to reduce frequency).
     - *Email 2 (Final Warning + Incentive):* *"Last chance to keep your VIP perks (+ 20% off code)"*.
   - If they do not open within 14 days, **automatically suppress them**. Suppressing dead contacts protects domain sender reputation, prevents spam traps, and slashes Klaviyo/Sendlane software bills by up to 30%.
+* **The 300-Day Unengaged Klaviyo Bill-Slashing SOP (Max Sturtevant / Well Copy):**
+  - Build a dedicated suppression segment with 5 exact conditions: `Subscribed to Email` **AND** `Opened Email = 0 in last 300 days` **AND** `Clicked Email = 0 in last 300 days` **AND** `Placed Order = 0 in last 300 days` **AND** `Received Email >= 10 over all time`.
+  - Export this segment as CSV $\rightarrow$ Re-import directly into **Klaviyo Suppressed Profiles** $\rightarrow$ Immediately downgrade your Klaviyo active-profile billing plan. Routinely saves **\$900+/mo (\$10K+/yr)** while boosting primary inbox placement.
 
 ### 3. The 5-Bucket Strategic Campaign Cadence Calendar
 Map campaign sends across 5 rotating strategic buckets to eliminate list fatigue:
@@ -1206,10 +1254,17 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
 ### 3. High-Leverage Tactical Execution Rules (Max Sturtevant Standards)
 * **The <20-Word Distraction-Free Pattern Interrupt Email:**
   - For urgency sends (restocks, flash drops, price drops, last-chance), test a zero-design plain-text email containing strictly **1–2 sentences (<20 words) + 1 primary CTA button**. With zero competing hero banners or product grids, the button absorbs 100% of click intent and outperforms heavily designed HTML templates **9 out of 10 times**.
+* **The Full "Re:" Thread Reply Email Format:**
+  - Format high-intent follow-ups (non-openers, cart abandon, flash sale last-chance, restocks) as a genuine reply thread: `Subject: Re: [Original Subject]`, 2–3 casual plain-text sentences at the top, followed directly below by the quoted prior email in light grey text (`"On [Date], [Brand] wrote:"`). Cuts through promotional fatigue and triggers immediate human-thread open reflexes.
+* **Anti-Boring Visual Design, Top-Left Pop-Up "X" Pattern Break, & Revenue-Tiered Cadence:**
+  - *Anti-Boring Layouts:* Rotate hero structures and product grid formats across sends; whenever body text exceeds 4–5 lines, convert it into an infographic or stat callout block; transform passive email footers into clickable category-button shopping hubs.
+  - *Pop-Up Top-Left "X" Pattern Break:* Move the pop-up close `"X"` button to the **top-left corner** instead of top-right—disrupting automatic right-thumb/cursor dismissal muscle memory and forcing an extra half-second of offer comprehension.
+  - *Revenue-Tiered Cadence & Broad Segmentation:* Scale weekly campaign sends with revenue and catalog depth (**\$0–\$50K/mo = 2x/wk**; **\$50K–\$250K/mo = 3x/wk**; **\$250K–\$1M/mo = 4x/wk**; **\$1M+/mo = 5–6x/wk**). Maintain **3–5 broad engagement segments** rather than over-engineered micro-segments that starve campaigns of profitable reach.
 * **The Pain vs. Pleasure Hero Image Conversion Law:**
   - In split tests comparing a hero image of a happy person using the product vs. a person visibly experiencing the core pain point, the happy image wins higher **CTR**, while the **pain-state image drives dramatically higher purchases and revenue**. Always judge email A/B winners by **Revenue Per Recipient (RPR)**, never Click Rate alone.
-* **SMS Unit-Economics & Formatting Rules (98% Open Rate, High Cost Discipline):**
-  - *Frequency:* Maximum **1–2 SMS/week** reserved strictly for high-urgency announcements and drops (leave nurture/education to email to protect against elevated SMS unsubscribe rates).
+* **SMS Unit-Economics, Formatting & The 5 Core SMS Flow Delays (98% Open Rate Discipline):**
+  - *Frequency & Scope:* Maximum **1–2 SMS/week** reserved strictly for drops, sales, and high-intent abandonment flows (never waste SMS on general nurture to protect against elevated unsubscribe rates).
+  - *The 5 Core SMS Flows & Exact Delays:* (1) **Welcome** (Instant code + Day 7 expiry nudge), (2) **Site Abandon** (4-hour delay), (3) **Browse Abandon** (3-hour delay), (4) **Cart Abandon** (30-minute delay), (5) **Checkout Abandon** (30-minute delay).
   - *Strict $\le$160-Character Cap:* Going to 161 characters doubles per-message carrier billing without doubling ROI.
   - *SMS Text-Only Over MMS:* MMS (images/GIFs) costs **2–3x more** per send and rarely generates 2–3x incremental revenue.
   - *Zero Emojis in SMS:* Adding a single emoji switches SMS encoding from GSM-7 to UCS-2, consuming **35–50 characters** of budget and triggering double-segment billing.
@@ -1218,6 +1273,15 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
     - *Dec 4–14:* Gifting guides & routine bundles (embed a shipping cutoff calendar graphic directly under the hero in **every** send and inside Cart/Checkout abandonment flows).
     - *Cutoff Flash Sends (Email + SMS):* Dedicated urgency blasts on **Dec 15 (Standard)**, **Dec 19 (Priority)**, and **Dec 21 (Overnight)** — optionally stacked with a free expedited shipping upgrade.
     - *Dec 22–24 Pivot:* Switch 100% of campaigns to **Instant Digital Gift Cards** to capture panicked last-minute shoppers after physical shipping closes.
+
+---
+
+## 5.4. The 4-Layer AI Email Skill Architecture (Well Copy "MX" Blueprint)
+When encoding lifecycle retention workflows into an autonomous AI agent or skill (e.g., Claude / Antigravity skills), never stuff brand voice, SOPs, and swipe files into one monolithic prompt. Separate the architecture into **4 modular layers**:
+1. **Layer 1 — Router:** Classifies the incoming task (Campaign, Flow, Audit, Pop-up, or QA) and loads only the exact procedure needed.
+2. **Layer 2 — Procedures (SOPs):** Deterministic step-by-step execution playbooks (angle selection, brief generation, copy drafting, wireframe blocks, compliance checks).
+3. **Layer 3 — References:** Proven swipe libraries, SMS/subject-line formulas, layout frameworks, and Klaviyo deliverability/suppression specs.
+4. **Layer 4 — Brand Brain Memory:** Persistent brand-specific ground truth (customer research, VoC reviews, approved voice rules, forbidden phrases, and gold-standard sample copy).
 
 ---
 
@@ -1384,6 +1448,18 @@ With Meta launching **Muse** (its personal AI agent inside Instagram DMs) to org
 * **Engineer Save-Worthy Utility:** Structure Reels and carousels so they function as bookmarkable artifacts (ingredient lists, step-by-step routines, shopping checklists, packing/travel guides) that an AI DM agent can cleanly parse into a buying list.
 * **Include Explicit Machine-Readable Text:** Put exact product names, SKUs, and step numbers in captions and on-screen text overlays so DM agents accurately pull your brand into user shopping lists.
 * **B2B Attribution Warning (LinkedIn):** Vanity metrics (impressions, likes, followers) serve influencers, not founders—and ~40% of LinkedIn posts are now AI-generated noise. Track only two B2B founder numbers: (1) which exact post, DM, or comment originated each closed client, and (2) the time/cash investment required to acquire them.
+
+### Gamma's 500+/Month Creator Engine (\$0 $\rightarrow$ \$100M ARR — Kyle Poyar Standard)
+Gamma scaled to \$100M ARR with **1 in 3 new signups driven by creators** by treating creator marketing as a quantitative growth channel rather than PR sponsorships:
+* **The 3 Creator Archetypes (Sequenced):** (1) **Pro Creators** (domain credibility and trust—*always start here*), (2) **UGC Creators** (high-volume native format execution), and (3) **Customers** (unfiltered authenticity).
+* **Dark-Social Attribution Triangulation:** Never force reach-killing tracked UTM links inside organic social posts. Pipe a mandatory, **randomized onboarding HDYHAU** (*"How did you hear about us?"*) survey directly into your revenue warehouse. Because social and word-of-mouth show a **0.93 correlation**, credit ~20% of self-reported WOM back to creator campaigns.
+* **Power-Law Cohort Economics & 70/20/10 Budget Split:** Judge creators at the **cohort level**, never post-by-post (the top post generates **900x** the views of the worst, and the top 20% of posts drive 2/3 of total views). Allocate budget **70% low-cost / 20% mid-tier / 10% experimental** to capture asymmetric viral upside.
+* **Optimize for 6-Month Retained Subscribers (Not CPMs):** **YouTube** drove **41% of paid subscribers at 1/4 of TikTok's CPA** while compounding long-tail SEO/AEO discovery; **LinkedIn** delivered the highest 6-month subscriber retention.
+* **Roster Refresh & Operating Structure:** Proactively rotate out **~70% of your creator roster** once repeat-creator CPMs spike 4–5x from audience saturation. Pair an internal **Partnerships Lead** with a **Growth/Data Lead**, and hire platform- or country-specialist agencies rather than generalist influencer shops.
+
+### 2026 Platform Distribution Guardrails (Meta AI Labels & Warm LinkedIn Outbound)
+* **Meta Unlabeled Realistic AI Reach Penalty:** Facebook and Instagram now strip non-follower discovery reach (and impose repeat-offender account restrictions) on realistic AI-generated photo, video, or audio missing Meta's native **"AI label"**. Always apply native disclosure labels to realistic synthetic assets.
+* **Warm-Content LinkedIn Outbound (81% Reply Rate):** Pre-warm ICP accounts with targeted problem-diagnosis posts and meaningful comment threads before sending a DM—turning cold pitches into warm conversations (benchmark: **81% reply rate** and **40 closed clients vs. 6** from equivalent cold DMs).
 
 ---
 
@@ -1986,6 +2062,9 @@ The B2B and D2C buyer journey has fundamentally changed: buyers no longer browse
      - Publish un-gated, transparent pricing tables (LLMs heavily penalize sites that hide pricing behind "Book a Demo" forms).
      - Structure content around clear, problem-solving entity triples (*[Brand Name] solves [Specific Bottleneck] for [Target ICP]*).
      - Maintain active, positive brand sentiment across Reddit, GitHub, and independent review directories to win cross-web consensus.
+4. **Agentic Commerce Proof & 2027+ Personal Search Agents (Meta Muse & Google Search Roadmap):**
+   - **Meta Muse Shopping Proof:** Meta's Q3 2026 earnings disclosed that **>25% of Muse users now shop directly through Muse**, spending **>\$200 on average**. Because agent-assisted visits are frequently miscounted as standard human web traffic, implement dedicated AI-agent telemetry (e.g., Profound) to isolate agent conversion paths and revenue share.
+   - **Google Search Personal AI Agent (2027+ Roadmap):** Google Search head Liz Reid outlined Google's transition from query-response search into a **stateful personal AI agent** acting directly on stored user preferences—making machine-readable merchant feeds, un-gated pricing, and third-party entity consensus non-negotiable for discovery.
 
 ---
 

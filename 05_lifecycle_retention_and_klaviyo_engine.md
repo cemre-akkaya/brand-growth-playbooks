@@ -273,6 +273,9 @@ You cannot achieve 50%+ open rates with a bloated list of dead subscribers:
     - *Email 1 (Emotional Re-Hook):* *"Are we breaking up?"* or *"Should we stop emailing you?"* (Offers 1-click preference center to reduce frequency).
     - *Email 2 (Final Warning + Incentive):* *"Last chance to keep your VIP perks (+ 20% off code)"*.
   - If they do not open within 14 days, **automatically suppress them**. Suppressing dead contacts protects domain sender reputation, prevents spam traps, and slashes Klaviyo/Sendlane software bills by up to 30%.
+* **The 300-Day Unengaged Klaviyo Bill-Slashing SOP (Max Sturtevant / Well Copy):**
+  - Build a dedicated suppression segment with 5 exact conditions: `Subscribed to Email` **AND** `Opened Email = 0 in last 300 days` **AND** `Clicked Email = 0 in last 300 days` **AND** `Placed Order = 0 in last 300 days` **AND** `Received Email >= 10 over all time`.
+  - Export this segment as CSV $\rightarrow$ Re-import directly into **Klaviyo Suppressed Profiles** $\rightarrow$ Immediately downgrade your Klaviyo active-profile billing plan. Routinely saves **\$900+/mo (\$10K+/yr)** while boosting primary inbox placement.
 
 ### 3. The 5-Bucket Strategic Campaign Cadence Calendar
 Map campaign sends across 5 rotating strategic buckets to eliminate list fatigue:
@@ -336,10 +339,17 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
 ### 3. High-Leverage Tactical Execution Rules (Max Sturtevant Standards)
 * **The <20-Word Distraction-Free Pattern Interrupt Email:**
   - For urgency sends (restocks, flash drops, price drops, last-chance), test a zero-design plain-text email containing strictly **1–2 sentences (<20 words) + 1 primary CTA button**. With zero competing hero banners or product grids, the button absorbs 100% of click intent and outperforms heavily designed HTML templates **9 out of 10 times**.
+* **The Full "Re:" Thread Reply Email Format:**
+  - Format high-intent follow-ups (non-openers, cart abandon, flash sale last-chance, restocks) as a genuine reply thread: `Subject: Re: [Original Subject]`, 2–3 casual plain-text sentences at the top, followed directly below by the quoted prior email in light grey text (`"On [Date], [Brand] wrote:"`). Cuts through promotional fatigue and triggers immediate human-thread open reflexes.
+* **Anti-Boring Visual Design, Top-Left Pop-Up "X" Pattern Break, & Revenue-Tiered Cadence:**
+  - *Anti-Boring Layouts:* Rotate hero structures and product grid formats across sends; whenever body text exceeds 4–5 lines, convert it into an infographic or stat callout block; transform passive email footers into clickable category-button shopping hubs.
+  - *Pop-Up Top-Left "X" Pattern Break:* Move the pop-up close `"X"` button to the **top-left corner** instead of top-right—disrupting automatic right-thumb/cursor dismissal muscle memory and forcing an extra half-second of offer comprehension.
+  - *Revenue-Tiered Cadence & Broad Segmentation:* Scale weekly campaign sends with revenue and catalog depth (**\$0–\$50K/mo = 2x/wk**; **\$50K–\$250K/mo = 3x/wk**; **\$250K–\$1M/mo = 4x/wk**; **\$1M+/mo = 5–6x/wk**). Maintain **3–5 broad engagement segments** rather than over-engineered micro-segments that starve campaigns of profitable reach.
 * **The Pain vs. Pleasure Hero Image Conversion Law:**
   - In split tests comparing a hero image of a happy person using the product vs. a person visibly experiencing the core pain point, the happy image wins higher **CTR**, while the **pain-state image drives dramatically higher purchases and revenue**. Always judge email A/B winners by **Revenue Per Recipient (RPR)**, never Click Rate alone.
-* **SMS Unit-Economics & Formatting Rules (98% Open Rate, High Cost Discipline):**
-  - *Frequency:* Maximum **1–2 SMS/week** reserved strictly for high-urgency announcements and drops (leave nurture/education to email to protect against elevated SMS unsubscribe rates).
+* **SMS Unit-Economics, Formatting & The 5 Core SMS Flow Delays (98% Open Rate Discipline):**
+  - *Frequency & Scope:* Maximum **1–2 SMS/week** reserved strictly for drops, sales, and high-intent abandonment flows (never waste SMS on general nurture to protect against elevated unsubscribe rates).
+  - *The 5 Core SMS Flows & Exact Delays:* (1) **Welcome** (Instant code + Day 7 expiry nudge), (2) **Site Abandon** (4-hour delay), (3) **Browse Abandon** (3-hour delay), (4) **Cart Abandon** (30-minute delay), (5) **Checkout Abandon** (30-minute delay).
   - *Strict $\le$160-Character Cap:* Going to 161 characters doubles per-message carrier billing without doubling ROI.
   - *SMS Text-Only Over MMS:* MMS (images/GIFs) costs **2–3x more** per send and rarely generates 2–3x incremental revenue.
   - *Zero Emojis in SMS:* Adding a single emoji switches SMS encoding from GSM-7 to UCS-2, consuming **35–50 characters** of budget and triggering double-segment billing.
@@ -348,6 +358,15 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
     - *Dec 4–14:* Gifting guides & routine bundles (embed a shipping cutoff calendar graphic directly under the hero in **every** send and inside Cart/Checkout abandonment flows).
     - *Cutoff Flash Sends (Email + SMS):* Dedicated urgency blasts on **Dec 15 (Standard)**, **Dec 19 (Priority)**, and **Dec 21 (Overnight)** — optionally stacked with a free expedited shipping upgrade.
     - *Dec 22–24 Pivot:* Switch 100% of campaigns to **Instant Digital Gift Cards** to capture panicked last-minute shoppers after physical shipping closes.
+
+---
+
+## 5.4. The 4-Layer AI Email Skill Architecture (Well Copy "MX" Blueprint)
+When encoding lifecycle retention workflows into an autonomous AI agent or skill (e.g., Claude / Antigravity skills), never stuff brand voice, SOPs, and swipe files into one monolithic prompt. Separate the architecture into **4 modular layers**:
+1. **Layer 1 — Router:** Classifies the incoming task (Campaign, Flow, Audit, Pop-up, or QA) and loads only the exact procedure needed.
+2. **Layer 2 — Procedures (SOPs):** Deterministic step-by-step execution playbooks (angle selection, brief generation, copy drafting, wireframe blocks, compliance checks).
+3. **Layer 3 — References:** Proven swipe libraries, SMS/subject-line formulas, layout frameworks, and Klaviyo deliverability/suppression specs.
+4. **Layer 4 — Brand Brain Memory:** Persistent brand-specific ground truth (customer research, VoC reviews, approved voice rules, forbidden phrases, and gold-standard sample copy).
 
 ---
 

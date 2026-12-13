@@ -68,6 +68,20 @@ When your product challenges a deeply ingrained customer habit or cultural norm,
 * **The Lateral Transplant Mechanic:** Take the exact same overkill habit and move it into an unrelated everyday context where nobody has an ego invested, making the absurdity self-evident without making a single arguable claim.
 * **Benchmark Example (Ocean & San):** Instead of lecturing casual weekend cyclists that wearing tight pro race kits to a 12 mph coffee ride looks ridiculous, the ad shows a man in a full Grand Prix Nomex fire suit driving an open Jeep to get a latte. Zero dialogue, zero stats—just the tagline: *"Not every ride needs a race kit."* The viewer laughs first, then realizes *they* are the guy in the Jeep.
 
+#### 5. Absurd Alternatives Anchoring (Shlomo Genchin / Demand Curve #356 Standard)
+When prospects compare your price against cheap category commodities, hijack the comparison frame before quoting your price:
+* **The Escalation Mechanic:** List increasingly ridiculous workarounds to solve the customer's exact pain (e.g., *soundproof your entire house, live in a human hamster ball, relocate to Antarctica, buy a private island*) before presenting your product as the lone sane option.
+* **Price Anchor Shift:** Reframing the alternative set moves the buyer's subconscious price anchor from *\$59 vs. \$89 competitors* to *\$59 vs. \$40,000*, collapsing price resistance through humor and contrast.
+
+#### 6. Specific Identity × Specific Problem Callouts ("Specificity Is Proof" — Demand Curve #356)
+Generic personas (*"busy managers"*, *"small business owners"*) trigger scroll blindness. Calling out the exact intersection of micro-identity and acute operational friction triggers the **cocktail-party name reflex**:
+* **Execution Formula:** Name the exact role + the exact recurring headache in the first line (e.g., *"For the office manager rebuilding the entire shift schedule every time someone calls in sick"*).
+* **Why It Converts:** Hyper-specificity proves insider domain intimacy faster than any credential badge or case study list—prospects immediately assume anyone who describes their problem that precisely must know how to solve it.
+
+#### 7. Symptom vs. Root-Cause Reframing (Katelyn Bourgoin / Focusing Illusion — Zocdoc Pattern)
+Buyers naturally fixate on the surface symptom they feel daily (the Focusing Illusion), causing competitors to fight commodity feature wars over the symptom:
+* **The Reframe Move:** Expose the hidden structural root cause underneath the symptom (e.g., patients obsess over *long doctor wait times* $\rightarrow$ root cause is *patients have zero market power or scheduling visibility* $\rightarrow$ positioning shift: *"See open doctors and choose"*). Owning the root cause makes rival feature checklists irrelevant.
+
 ### Phase 2: April Dunford's Positioning Architecture (*Obviously Awesome* & *Sales Pitch*)
 Before drafting slogans or launching ads, define the 5 structural positioning pillars and translate them into a high-converting narrative pitch:
 

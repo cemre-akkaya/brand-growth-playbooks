@@ -74,6 +74,17 @@ Incrementality is truth, yet you cannot kill Last-Click or Multi-Touch Attributi
   - **\$25M–\$35M+/quarter:** Add MMM with Trust-but-Verify. Be deeply skeptical of "real-time MMM" or MMM vendors pitching <\$10M spend accounts; redeploy that analytics fee into media and creative.
 * **Incentive Rule:** *Always pay teams—and especially agencies—on slow clocks (quarterly/annual incrementality), never on fast platform ROAS.*
 
+### Phase 0.2.1: CPiS (Cost Per Incremental Sale) & The xStack Cheat Code (Avinash Kaushik / TMAI #536 Standard)
+Platform-reported **Attributable CPS (Cost Per Sale)** routinely hides massive budget waste when channels harvest existing demand rather than creating net-new buyers:
+* **The \$90 vs. \$1,034 Reality Check:** A campaign reporting **\$90 attributable CPS** (beating a \$120 target across 10,000 reported orders) revealed a true Meta Conversion Lift Study **CPiS (Cost Per Incremental Sale) of \$1,034**—only 870 orders were genuinely incremental, while 9,130 would have occurred without the ad spend.
+* **The xStack Cross-Channel Cheat Code (No Expensive 4-Cell Test Required):** To expose cross-channel overlap without funding a complex 4-cell factorial experiment:
+  1. **Run 2 Free Platform Lift Studies:** Measure solo lift per channel (e.g., TikTok solo at \$100K = 750 incremental orders / **\$133 CPiS**; Google solo at \$100K = 400 incremental orders / **\$250 CPiS**).
+  2. **Run 1 Combined Geo Holdout (Both ON vs. Both OFF):** Measure joint incremental output across both channels simultaneously (e.g., 1,000 combined incremental orders instead of 1,150—exposing 150 overlapping orders claimed by both).
+  3. **Compute Marginal xStack CPiS:**
+     - *Google on top of TikTok:* $1{,}000 - 750 = 250$ marginal orders $\rightarrow$ $\$100\text{K} / 250 =$ **\$400 marginal CPiS** (**cut/reallocate**).
+     - *TikTok on top of Google:* $1{,}000 - 400 = 600$ marginal orders $\rightarrow$ $\$100\text{K} / 600 =$ **\$167 marginal CPiS** (**scale**).
+  4. **Optimize the Split:** Shift budget iteratively toward the lower marginal CPiS channel (e.g., \$125K TikTok / \$75K Google) or run a **Mixture Experiment** (testing 0 / 25 / 37.5 / 50 / 62.5 / 75 / 100% splits) to map exact diminishing-returns curves.
+
 ### Phase 0.3: B2B SaaS Growth & "SaaSpocalypse" Benchmarks (Kyle Poyar / ChartMogul 2,755-Company Study)
 When auditing B2B SaaS markets in the AI era, separate narrative panic from actual cohort data:
 * **Attention Crisis, Not Churn Collapse:** Empirical data across 2,755 SaaS companies shows **GRR and NRR remain flat YoY** — customers are not "vibecoding" replacements for mission-critical software. The slowdown is a **new customer acquisition crisis** (net-new customer additions down 15%–25% YoY; e.g., HubSpot held 101% NRR while net-new adds fell 51%).

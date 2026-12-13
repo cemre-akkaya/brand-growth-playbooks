@@ -124,6 +124,12 @@ Standard e-commerce pop-ups convert at a dismal 2%–3%. By engineering high-con
 3. **Price Typography & Cognitive Friction Elimination:**
    - **Remove all decimal points and trailing zeros:** Write **`$49`** or **`49 AED`**, never **`$49.00`** or **`49.00 AED`**.
    - Shorter character length and fewer phonological syllables in the brain directly reduce perceived price magnitude.
+4. **The Sludge vs. Good Friction Audit (Katelyn Bourgoin / Behavioral Economics):**
+   - **Purge Toxic "Sludge":** Audit and eliminate malicious friction designed to trap buyers (hidden rebates, buried cancellation flows, surprise auto-renewals). Sludge inflates short-term retention metrics while permanently destroying trust, LTV, and referrals—adopt proactive renewal reminders (SparkToro model).
+   - **Deploy Calibrated "Good Friction":** Not all friction hurts conversion. High-ticket offers (e.g., \$100K engagements) *lose* trust with reckless 1-click checkout. Use **multi-step forms** (+10%+ conversion vs. single-step because perceived effort per step is tiny) and **gamified pop-ups** (spin-to-win ~2x opt-in rate) where micro-effort builds psychological commitment.
+5. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
+   - **The Lift:** Configure onsite AI chat assistants to **ask for the visitor's first name** at chat start (never creepily auto-pull full name + surname from account records) and use it naturally. Empirical testing shows **+15.1% purchase intent** and **+35.5% email opt-in**.
+   - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**.
 
 ### Phase 7: Prioritizing the Experiment Backlog (PIE Framework)
 Score every potential test from 1 to 10:
