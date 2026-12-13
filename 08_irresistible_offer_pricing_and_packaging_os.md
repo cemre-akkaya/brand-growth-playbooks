@@ -103,6 +103,9 @@ Pricing is not just math; it is cognitive perception and psychological tolerance
      3. *At what price does it start getting expensive, but you would still buy?* (**Expensive / Premium**)
      4. *At what price is it too expensive to consider?* (**Too Expensive**)
    - The intersection curves calculate your **Optimum Price Point (OPP)** and **Price Indifference Point (IDP)**, eliminating guesswork.
+5. **Absurd Alternatives Price Anchoring (Shlomo Genchin / Demand Curve #356):**
+   - Before revealing your price, hijack the buyer's reference frame by listing increasingly absurd, high-cost workarounds to solve their exact pain (e.g., *spend \$40,000 soundproofing the house, live in a human hamster ball, relocate to Antarctica, buy a private island*), then introduce your product as the lone sane choice.
+   - Shifts the mental comparison from *\$59 vs. \$45 Amazon competitors* to *\$59 vs. \$40,000*, collapsing price resistance without discounting.
 
 ### Phase 5: Alex Hormozi's 4 Core Guarantee Architectures & Risk Reversal
 Move beyond passive, generic 30-day return policies. Deploy calculated risk reversals that mathematically eliminate customer purchasing hesitation:

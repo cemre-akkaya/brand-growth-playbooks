@@ -576,6 +576,7 @@ The hook determines 80% of an ad's efficiency. Every brief must specify:
   3. *The Specific Case Study:* "How [Persona] achieved [Outcome] in [Exact Days] without [Pain]."
   4. *The Visual Comparison:* Two hands holding the competitor's broken result vs. your clean result.
   5. *The Accidental Discovery:* "I was about to shut down my store until I tested this one setting..."
+  6. *The Specific Identity × Pain Callout ("Specificity Is Proof" — Demand Curve #356):* Name the exact micro-role + recurring Tuesday headache (*"For the office manager rebuilding the whole shift schedule every time someone calls in sick"*) to trigger the cocktail-party name reflex.
 
 ### Phase 3: The 6 High-Converting 2026 Production Formats
 1. **The High-Contrast "Before vs. After" Split Screen (The Visual Hook King):**
@@ -685,6 +686,17 @@ Most B2B teams overpay on LinkedIn because they treat Meta like broad consumer t
 ### Phase 10: AI Creative QA Gate & Platform Policy Guardrails (Demand Curve #356)
 * **The "Slow Down to Speed Up" AI QA Gate:** Generative AI compresses creative *production* time, **not** quality assurance. Enforce a mandatory human QA gate (copy accuracy, hallucination/artifact check, unoccluded CTAs, brand compliance) before any AI-produced ad receives budget. Shipping unreviewed AI variations burns \$5K+ on sloppy execution and produces zero valid creative learnings.
 * **Meta 28-Day Value Optimization & EU DSA Verification:** App advertisers with longer payback windows should test **Meta's 28-Day Value Optimization** to capture delayed LTV events; all brands advertising in Europe must pre-verify advertiser identity and landing-page claims ahead of **EU DSA scam-ad verification tightening** to prevent abrupt delivery freezes.
+
+### Phase 11: True Paid Media Profitability — CPiS & The xStack Overlap Cheat Code (Avinash Kaushik / TMAI #536 Standard)
+Never scale paid ad budgets purely on platform-reported CPA/ROAS. Ad platforms claim credit for orders that would have happened organically anyway:
+* **Attributable CPS vs. Real CPiS (Cost Per Incremental Sale):** In audited accounts, a Meta campaign reporting **\$90 attributable CPS** (beating a \$120 target across 10,000 reported orders) revealed a true Conversion Lift Study **CPiS of \$1,034**—only 870 orders were incremental while 9,130 would have occurred without the ads.
+* **The xStack Cross-Channel Cheat Code (Fast Reallocation Without a 4-Cell Test):**
+  1. Run **2 free solo platform lift studies** (e.g., TikTok solo at \$100K = 750 incremental orders / \$133 CPiS; Google solo at \$100K = 400 incremental orders / \$250 CPiS).
+  2. Run **1 combined geo holdout** (Both ON vs. Both OFF = 1,000 joint incremental orders instead of 1,150, exposing 150 double-counted overlapping orders).
+  3. Compute **Marginal xStack CPiS** to decide where to scale vs. cut:
+     - *Google on top of TikTok:* $1{,}000 - 750 = 250$ marginal orders $\rightarrow$ **\$400 marginal CPiS** (**cut**).
+     - *TikTok on top of Google:* $1{,}000 - 400 = 600$ marginal orders $\rightarrow$ **\$167 marginal CPiS** (**scale**).
+  4. Reallocate iteratively (e.g., \$125K TikTok / \$75K Google) or run a **Mixture Experiment** (0/25/37.5/50/62.5/75/100% splits) to find the exact diminishing-returns point. *(See Playbook 1, Phase 0.2.1 for full CFO/measurement integration.)*
 
 ---
 
@@ -1741,6 +1753,9 @@ Pricing is not just math; it is cognitive perception and psychological tolerance
      3. *At what price does it start getting expensive, but you would still buy?* (**Expensive / Premium**)
      4. *At what price is it too expensive to consider?* (**Too Expensive**)
    - The intersection curves calculate your **Optimum Price Point (OPP)** and **Price Indifference Point (IDP)**, eliminating guesswork.
+5. **Absurd Alternatives Price Anchoring (Shlomo Genchin / Demand Curve #356):**
+   - Before revealing your price, hijack the buyer's reference frame by listing increasingly absurd, high-cost workarounds to solve their exact pain (e.g., *spend \$40,000 soundproofing the house, live in a human hamster ball, relocate to Antarctica, buy a private island*), then introduce your product as the lone sane choice.
+   - Shifts the mental comparison from *\$59 vs. \$45 Amazon competitors* to *\$59 vs. \$40,000*, collapsing price resistance without discounting.
 
 ### Phase 5: Alex Hormozi's 4 Core Guarantee Architectures & Risk Reversal
 Move beyond passive, generic 30-day return policies. Deploy calculated risk reversals that mathematically eliminate customer purchasing hesitation:
