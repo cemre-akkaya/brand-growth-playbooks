@@ -85,6 +85,21 @@ Platform-reported **Attributable CPS (Cost Per Sale)** routinely hides massive b
      - *TikTok on top of Google:* $1{,}000 - 400 = 600$ marginal orders $\rightarrow$ $\$100\text{K} / 600 =$ **\$167 marginal CPiS** (**scale**).
   4. **Optimize the Split:** Shift budget iteratively toward the lower marginal CPiS channel (e.g., \$125K TikTok / \$75K Google) or run a **Mixture Experiment** (testing 0 / 25 / 37.5 / 50 / 62.5 / 75 / 100% splits) to map exact diminishing-returns curves.
 
+### Phase 0.2.2: The Big 4 CxO KPIs, Brand Lift Studies (BLS) & MMM "Trust, But Verify" Protocol (Avinash Kaushik / TMAI #538)
+To align marketing, CFOs, and boards without methodology manipulation, anchor executive reporting on **4 KPIs** across two engines:
+* **Short & Medium-Term (Performance — via MMM):** (1) **Incremental Sales**, (2) **Cost Per Incremental Sale (CPiS)**.
+* **Medium & Long-Term (Brand — via BLS Experiments):** (3) **# of Individuals Lifted (NIL)**, (4) **Cost Per Individual Lifted (CPIL)**.
+* **Brand Lift Study (BLS) Guardrails:**
+  - **Never express lift as a relative percentage:** "+9% lift" obscures a tiny baseline; report **+3 percentage points** alongside the baseline.
+  - **Require a 90%+ confidence interval that never crosses zero** (e.g., +1.4 to +4.6 pts), then convert points into humans and dollars (10M unique reach × 3 pts = 300K NIL; \$2M spend = **\$6.67 CPIL**).
+  - **Audit sample size first:** 10,000 survey responses detect real small lifts that 1,000 responses are blind to.
+  - **Never compare BLS across platforms:** Meta, Google, and TikTok BLS scores are non-comparable (different questions, respondents, and control mechanics).
+* **MMM Reality Benchmarks & "Trust, But Verify" (TbV) Rules:**
+  - Across Kaushik's studies, all marketing combined drives **0%–25% of sales (median: 4.7%)**; 85%+ is base product, service, and brand equity.
+  - **Always include Email inside your MMM** so paid channels cannot steal credit for email-driven conversions.
+  - Judge CPiS against **order gross margin** (not top-line revenue) AND check the **marginal cost of the next order** (e.g., \$40 average CPiS vs. \$83 marginal CPiS).
+  - *Tight means sure, not right:* Three different MMMs can fit historical data equally well and recommend opposite budgets. Run **TbV geo holdouts** on the highest-stakes channel (big spend, near margin floor, or wide uncertainty): use a **separate campaign per cell** so platform AI cannot shift spend across regions, include ramp-up and cool-down windows, read outcomes from *your own* systems, and fund the test adequately.
+
 ### Phase 0.3: B2B SaaS Growth & "SaaSpocalypse" Benchmarks (Kyle Poyar / ChartMogul 2,755-Company Study)
 When auditing B2B SaaS markets in the AI era, separate narrative panic from actual cohort data:
 * **Attention Crisis, Not Churn Collapse:** Empirical data across 2,755 SaaS companies shows **GRR and NRR remain flat YoY** — customers are not "vibecoding" replacements for mission-critical software. The slowdown is a **new customer acquisition crisis** (net-new customer additions down 15%–25% YoY; e.g., HubSpot held 101% NRR while net-new adds fell 51%).
@@ -143,6 +158,7 @@ Synthesize findings into a 1-page executive battlecard per major competitor:
 * *Their Core Value Proposition:* (What they tell the market).
 * *Their Real Vulnerability:* (What their customers complain about in secret).
 * *The Wedge:* (How to position against them in one sentence without sounding petty).
+* **Self-Updating Competitive Battlecard Engine (Kyle Poyar / Hugo Pereira Standard — Frends & GitBook):** Instead of static slides that decay in 30 days, run **3 weekly backend agents**: (1) a **Researcher** crawling competitor websites/pricing/news (Perplexity), (2) a **Sales Analyst** parsing every recorded sales call mentioning a rival for win/loss rate, deal size, and open pipeline, and (3) a **Positioning Copywriter** refreshing battlecards and objection handlers weekly. Expose the live battlecards directly inside **Claude MCP** so reps and outbound sequences automatically pull current differentiators without opening another tool.
 
 ---
 

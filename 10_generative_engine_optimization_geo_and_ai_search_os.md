@@ -109,6 +109,11 @@ The B2B and D2C buyer journey has fundamentally changed: buyers no longer browse
 4. **Agentic Commerce Proof & 2027+ Personal Search Agents (Meta Muse & Google Search Roadmap):**
    - **Meta Muse Shopping Proof:** Meta's Q3 2026 earnings disclosed that **>25% of Muse users now shop directly through Muse**, spending **>\$200 on average**. Because agent-assisted visits are frequently miscounted as standard human web traffic, implement dedicated AI-agent telemetry (e.g., Profound) to isolate agent conversion paths and revenue share.
    - **Google Search Personal AI Agent (2027+ Roadmap):** Google Search head Liz Reid outlined Google's transition from query-response search into a **stateful personal AI agent** acting directly on stored user preferences—making machine-readable merchant feeds, un-gated pricing, and third-party entity consensus non-negotiable for discovery.
+5. **The Self-Driving SEO/AEO Experiment Factory (Kyle Poyar / ngrok Standard — +30% Organic Traffic):**
+   - **GitHub Keyword & Instruction Registry:** Move master keywords/prompts and agent instructions out of CSVs into **GitHub Markdown** so humans and AI agents collaborate with full version history.
+   - **Weekly Sales-Call Terminology Sync:** Automatically extract recurring buyer phrasing from recorded sales calls (e.g., Sybill/Gong) every week to feed the registry, and run monthly pruning of dead terms (with human approval on deletions).
+   - **MCP-Connected Experiment Velocity:** Wire the GitHub registry via MCP/API to Search Console, Ahrefs, Profound, and GA4 so Claude runs **20 SEO/AEO experiments/week** (up from 2–3/month): `LLMs.txt`, H1/H2 structure, landing-page tests, and weekly regression checks (humans still write core editorial copy).
+   - **Highest-Converting GEO Page Formats:** **Compare pages**, **"Top 10" roundups**, and **agent-readable FAQs at the bottom of pages** (drove immediate traffic jumps within 1 week of launch). *Guardrail:* Audit weekly so AI does not over-niche keywords and hurt head-term rankings.
 
 ---
 

@@ -244,6 +244,21 @@ Platform-reported **Attributable CPS (Cost Per Sale)** routinely hides massive b
      - *TikTok on top of Google:* $1{,}000 - 400 = 600$ marginal orders $\rightarrow$ $\$100\text{K} / 600 =$ **\$167 marginal CPiS** (**scale**).
   4. **Optimize the Split:** Shift budget iteratively toward the lower marginal CPiS channel (e.g., \$125K TikTok / \$75K Google) or run a **Mixture Experiment** (testing 0 / 25 / 37.5 / 50 / 62.5 / 75 / 100% splits) to map exact diminishing-returns curves.
 
+### Phase 0.2.2: The Big 4 CxO KPIs, Brand Lift Studies (BLS) & MMM "Trust, But Verify" Protocol (Avinash Kaushik / TMAI #538)
+To align marketing, CFOs, and boards without methodology manipulation, anchor executive reporting on **4 KPIs** across two engines:
+* **Short & Medium-Term (Performance — via MMM):** (1) **Incremental Sales**, (2) **Cost Per Incremental Sale (CPiS)**.
+* **Medium & Long-Term (Brand — via BLS Experiments):** (3) **# of Individuals Lifted (NIL)**, (4) **Cost Per Individual Lifted (CPIL)**.
+* **Brand Lift Study (BLS) Guardrails:**
+  - **Never express lift as a relative percentage:** "+9% lift" obscures a tiny baseline; report **+3 percentage points** alongside the baseline.
+  - **Require a 90%+ confidence interval that never crosses zero** (e.g., +1.4 to +4.6 pts), then convert points into humans and dollars (10M unique reach × 3 pts = 300K NIL; \$2M spend = **\$6.67 CPIL**).
+  - **Audit sample size first:** 10,000 survey responses detect real small lifts that 1,000 responses are blind to.
+  - **Never compare BLS across platforms:** Meta, Google, and TikTok BLS scores are non-comparable (different questions, respondents, and control mechanics).
+* **MMM Reality Benchmarks & "Trust, But Verify" (TbV) Rules:**
+  - Across Kaushik's studies, all marketing combined drives **0%–25% of sales (median: 4.7%)**; 85%+ is base product, service, and brand equity.
+  - **Always include Email inside your MMM** so paid channels cannot steal credit for email-driven conversions.
+  - Judge CPiS against **order gross margin** (not top-line revenue) AND check the **marginal cost of the next order** (e.g., \$40 average CPiS vs. \$83 marginal CPiS).
+  - *Tight means sure, not right:* Three different MMMs can fit historical data equally well and recommend opposite budgets. Run **TbV geo holdouts** on the highest-stakes channel (big spend, near margin floor, or wide uncertainty): use a **separate campaign per cell** so platform AI cannot shift spend across regions, include ramp-up and cool-down windows, read outcomes from *your own* systems, and fund the test adequately.
+
 ### Phase 0.3: B2B SaaS Growth & "SaaSpocalypse" Benchmarks (Kyle Poyar / ChartMogul 2,755-Company Study)
 When auditing B2B SaaS markets in the AI era, separate narrative panic from actual cohort data:
 * **Attention Crisis, Not Churn Collapse:** Empirical data across 2,755 SaaS companies shows **GRR and NRR remain flat YoY** — customers are not "vibecoding" replacements for mission-critical software. The slowdown is a **new customer acquisition crisis** (net-new customer additions down 15%–25% YoY; e.g., HubSpot held 101% NRR while net-new adds fell 51%).
@@ -302,6 +317,7 @@ Synthesize findings into a 1-page executive battlecard per major competitor:
 * *Their Core Value Proposition:* (What they tell the market).
 * *Their Real Vulnerability:* (What their customers complain about in secret).
 * *The Wedge:* (How to position against them in one sentence without sounding petty).
+* **Self-Updating Competitive Battlecard Engine (Kyle Poyar / Hugo Pereira Standard — Frends & GitBook):** Instead of static slides that decay in 30 days, run **3 weekly backend agents**: (1) a **Researcher** crawling competitor websites/pricing/news (Perplexity), (2) a **Sales Analyst** parsing every recorded sales call mentioning a rival for win/loss rate, deal size, and open pipeline, and (3) a **Positioning Copywriter** refreshing battlecards and objection handlers weekly. Expose the live battlecards directly inside **Claude MCP** so reps and outbound sequences automatically pull current differentiators without opening another tool.
 
 ---
 
@@ -433,6 +449,12 @@ Generic personas (*"busy managers"*, *"small business owners"*) trigger scroll b
 Buyers naturally fixate on the surface symptom they feel daily (the Focusing Illusion), causing competitors to fight commodity feature wars over the symptom:
 * **The Reframe Move:** Expose the hidden structural root cause underneath the symptom (e.g., patients obsess over *long doctor wait times* $\rightarrow$ root cause is *patients have zero market power or scheduling visibility* $\rightarrow$ positioning shift: *"See open doctors and choose"*). Owning the root cause makes rival feature checklists irrelevant.
 
+#### 8. Information Gaps & Curiosity-Driven Naming (Katelyn Bourgoin / Loewenstein Psychology)
+When there is a personally relevant gap between what a buyer knows and what they want to know, the brain enters detective mode and feels a compulsive mental itch to close the loop:
+* **Rule:** Reveal just enough relevant context to trigger curiosity, hold back the payoff, and **always close the loop** (leaving loops open = trust-destroying clickbait).
+* **Product & Feature Naming:** Replace bland functional labels (*"Productivity Dashboard"*) with outcome-teasing names (*"Second Brain"*) that force the buyer to picture the transformation and click to discover how it works.
+* **Mystery Incentives:** Buyers exert more effort for an uncertain reward than a guaranteed one (e.g., *"Free Mystery Gift"* pop-ups out-convert standard flat welcome discounts).
+
 ### Phase 2: April Dunford's Positioning Architecture (*Obviously Awesome* & *Sales Pitch*)
 Before drafting slogans or launching ads, define the 5 structural positioning pillars and translate them into a high-converting narrative pitch:
 
@@ -481,6 +503,9 @@ Writing that converts is grounded in translation and sensory velocity:
    - Read every headline and bullet point. Ask: *"So what? Why should a busy, skeptical human care?"* Keep drilling down until the statement connects to a fundamental human desire (saving time, making money, protecting health, avoiding embarrassment).
 3. **The 5th-Grade Reading Velocity Standard:**
    - High conversion copy reads effortlessly. Eliminate multi-syllabic academic jargon, complex sentence structures, and passive verbs. Write in short 1- to 2-line conversational bursts.
+4. **Semantic Eco-Labeling: Say "Sustainable," Not "Green" (Science Says / JAMS Sept 2026, 10 Experiments):**
+   - Labeling eco-friendly products **"sustainable"** instead of **"green"** signals *long-term durability* rather than mere environmentalism—driving **+91.9% higher selection** vs. standard options and **+57% higher choice even at a 15% price premium** (\$24.60 vs. \$21.40), regardless of how eco-conscious the buyer is.
+   - *Guardrails:* Effect weakens on single-use goods (e.g., toilet paper). If forced to use *"green"*, pair it with an explicit multi-year durability warranty (e.g., 5–10 year guarantee) and keep pricing above the regular version (low prices undermine perceived sustainability).
 
 ### Phase 6: Behavioral Pricing Architecture (Science Says / Behavioral Economics)
 1. **Precision Number Anchoring:** Avoid round numbers (\$100, \$500, \$1,000). Use specific, non-round numbers (\$97, \$485, \$1,240, or 10.3%). Buyers psychologically interpret precise figures as calculated balance-sheet necessities rather than arbitrary markups.
@@ -682,6 +707,7 @@ Most B2B teams overpay on LinkedIn because they treat Meta like broad consumer t
    - **10% Personalized Interactive Lead Magnets:** Automated diagnostic tools (e.g., a domain-specific ABM grader) that deliver instant account-level value.
 3. **Employee-Led Organic-Style Creative:** Cut 30–60s employee-led videos directly from authentic organic shoots paired with sharp ~50-word statics—bypassing corporate ad blindness.
 4. **1-Hour Speed-to-Lead Territory Routing:** Cap reps at **45–60 target accounts each** and enforce a **<1-hour outbound call/follow-up SLA** armed with AI-enriched account and webinar context.
+5. **Turn Paid Ad Engagement Into Signal-Based Outbound (Kyle Poyar / ZenABM Standard):** Every Monday, pull companies engaging with your ABM/LinkedIn ads ranked by stage (`Interested` $\rightarrow$ `Aware` by impressions), auto-exclude customers/open demos, AI-qualify headcount & active ad count, and route up to 4 verified contacts per account into **intent-matched sequences** based on the exact ad theme they engaged with. **Critical AI Rule:** *Never let AI write "personalizations" (they read cringe and off-mark)*—use AI strictly for research, qualification, and intent routing, with human approval before sending. Benchmark: **4.87% reply rate / 3.63% positive reply rate** across 793 accounts.
 
 ### Phase 10: AI Creative QA Gate & Platform Policy Guardrails (Demand Curve #356)
 * **The "Slow Down to Speed Up" AI QA Gate:** Generative AI compresses creative *production* time, **not** quality assurance. Enforce a mandatory human QA gate (copy accuracy, hallucination/artifact check, unoccluded CTAs, brand compliance) before any AI-produced ad receives budget. Shipping unreviewed AI variations burns \$5K+ on sloppy execution and produces zero valid creative learnings.
@@ -873,6 +899,10 @@ Standard e-commerce pop-ups convert at a dismal 2%–3%. By engineering high-con
 5. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
    - **The Lift:** Configure onsite AI chat assistants to **ask for the visitor's first name** at chat start (never creepily auto-pull full name + surname from account records) and use it naturally. Empirical testing shows **+15.1% purchase intent** and **+35.5% email opt-in**.
    - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**.
+6. **Full-Funnel Behavioral Bias Matrix (TOF / MOF / BOF Audit Checklist):**
+   - **Top of Funnel (Attention):** Orienting response (pattern break), Negativity bias (lead with risk), Frequency illusion & Mere exposure (familiarity), Bizarreness / Von Restorff effect (odd one out), Cocktail party effect (call out buyer identity), Curiosity gap (open loop), Picture superiority (show, don't tell).
+   - **Middle of Funnel (Trust & Desire):** Labour illusion (show the craft/work behind the product), Zeigarnik effect (leave an open loop or progress bar unfinished), Similarity-attraction (mirror buyer identity), Reciprocity (give concrete value first), Narrative transportation (story over feature list), IKEA effect (let buyers customize/build their bundle).
+   - **Bottom of Funnel (Conversion):** Decoy effect (3-tier anchor), Choice overload reduction (trim options), Pain of paying reduction (reframe price, e.g., daily cost or small delivery fee), Default effect (pre-select best-value tier), Zero-price effect (free bonus/gift over small % off), Endowment effect (virtual try-on, quiz preview, or risk-free trial).
 
 ### Phase 7: Prioritizing the Experiment Backlog (PIE Framework)
 Score every potential test from 1 to 10:
@@ -996,6 +1026,7 @@ Flow Trigger Hierarchy:
   - *Wait 2 Days:* **Email 3:** "Welcome Offer Expires in 48 Hours" + Category Best Sellers + FAQ / Guarantee block.
   - *Wait 1 Day:* **SMS 2:** Urgency nudge: *"Your welcome discount expires tonight."*
   - *Wait 1 Day:* **Email 4:** **Plain-Text Founder Letter:** Raw, personal letter from the founder explaining customer service commitments, answering objections, and offering direct help.
+  - **2026 Welcome Flow Velocity & Friction Rules (Well Copy):** (1) **Send every single day** during the initial Welcome window—new leads go cold within days if you wait; (2) **Place the welcome discount code at the TOP of every single email** in the flow so buyers never dig back through their inbox; (3) Add a **Day-14 "Last-Ditch Store Credit" email** for non-buyers (if they haven't converted by Day 14, hit them with your strongest store-credit offer).
 
 ### Flow 2: Site Abandonment Flow (1–2 Emails)
 * **Trigger:** Active on Site.
@@ -1268,6 +1299,11 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
   - For urgency sends (restocks, flash drops, price drops, last-chance), test a zero-design plain-text email containing strictly **1–2 sentences (<20 words) + 1 primary CTA button**. With zero competing hero banners or product grids, the button absorbs 100% of click intent and outperforms heavily designed HTML templates **9 out of 10 times**.
 * **The Full "Re:" Thread Reply Email Format:**
   - Format high-intent follow-ups (non-openers, cart abandon, flash sale last-chance, restocks) as a genuine reply thread: `Subject: Re: [Original Subject]`, 2–3 casual plain-text sentences at the top, followed directly below by the quoted prior email in light grey text (`"On [Date], [Brand] wrote:"`). Cuts through promotional fatigue and triggers immediate human-thread open reflexes.
+* **The 7 "Unhinged" Pattern-Interrupt Email Formats + Anti-Template Storytelling (Max Sturtevant & Katelyn Bourgoin):**
+  - Break inbox blindness (where every brand sends the same Hero + Product Grid + Shop Now template) by rotating high-curiosity native formats: (1) **Breaking Newspaper Article** (shipping cutoffs/major drops), (2) **Leaked Founder/Team Group Chat or Slack Screenshot**, (3) **Mystery Discount Gamble** (8 codes listed, only 1 works—one shot to test), (4) **Incoming iOS AirDrop Request UI** (founder sending the offer as a file), (5) **Category Breakup Letter** (*"Dear [old product], it's not me, it's you"*), (6) **Native Reddit Thread Layout** (unfiltered review aesthetic), and (7) **Relatable Meme Hero** + **Hero-Section-Only Emails** (all eyes on one CTA).
+  - *No-Top-CTA Narrative Storytelling (Gymshark Teardown):* Remove header buttons completely so subscribers must read through a visceral, relatable emotional moment before reaching a single bottom CTA.
+  - *Subject + Preview Information-Gap Loops (Katelyn Bourgoin):* Open a curiosity loop in the subject line (*"Is what worth it?"*), widen it in preview text (*"Said what?? Am I missing something?"*), and pay it off immediately inside the email.
+  - *Pop-Up Offer Testing Hierarchy (Well Copy):* Validate pop-up offers via plain-text weekly campaign rotations first—top empirical winners: **#1 Mystery Discount**, **#2 Free Gift With Purchase**, and **Flat \$X off consistently beats X% off**.
 * **Anti-Boring Visual Design, Top-Left Pop-Up "X" Pattern Break, & Revenue-Tiered Cadence:**
   - *Anti-Boring Layouts:* Rotate hero structures and product grid formats across sends; whenever body text exceeds 4–5 lines, convert it into an infographic or stat callout block; transform passive email footers into clickable category-button shopping hubs.
   - *Pop-Up Top-Left "X" Pattern Break:* Move the pop-up close `"X"` button to the **top-left corner** instead of top-right—disrupting automatic right-thumb/cursor dismissal muscle memory and forcing an extra half-second of offer comprehension.
@@ -2080,6 +2116,11 @@ The B2B and D2C buyer journey has fundamentally changed: buyers no longer browse
 4. **Agentic Commerce Proof & 2027+ Personal Search Agents (Meta Muse & Google Search Roadmap):**
    - **Meta Muse Shopping Proof:** Meta's Q3 2026 earnings disclosed that **>25% of Muse users now shop directly through Muse**, spending **>\$200 on average**. Because agent-assisted visits are frequently miscounted as standard human web traffic, implement dedicated AI-agent telemetry (e.g., Profound) to isolate agent conversion paths and revenue share.
    - **Google Search Personal AI Agent (2027+ Roadmap):** Google Search head Liz Reid outlined Google's transition from query-response search into a **stateful personal AI agent** acting directly on stored user preferences—making machine-readable merchant feeds, un-gated pricing, and third-party entity consensus non-negotiable for discovery.
+5. **The Self-Driving SEO/AEO Experiment Factory (Kyle Poyar / ngrok Standard — +30% Organic Traffic):**
+   - **GitHub Keyword & Instruction Registry:** Move master keywords/prompts and agent instructions out of CSVs into **GitHub Markdown** so humans and AI agents collaborate with full version history.
+   - **Weekly Sales-Call Terminology Sync:** Automatically extract recurring buyer phrasing from recorded sales calls (e.g., Sybill/Gong) every week to feed the registry, and run monthly pruning of dead terms (with human approval on deletions).
+   - **MCP-Connected Experiment Velocity:** Wire the GitHub registry via MCP/API to Search Console, Ahrefs, Profound, and GA4 so Claude runs **20 SEO/AEO experiments/week** (up from 2–3/month): `LLMs.txt`, H1/H2 structure, landing-page tests, and weekly regression checks (humans still write core editorial copy).
+   - **Highest-Converting GEO Page Formats:** **Compare pages**, **"Top 10" roundups**, and **agent-readable FAQs at the bottom of pages** (drove immediate traffic jumps within 1 week of launch). *Guardrail:* Audit weekly so AI does not over-niche keywords and hurt head-term rankings.
 
 ---
 
@@ -2329,6 +2370,15 @@ Design the post-purchase thank-you page upsell:
 | Starts running paid ads on Day 1 before fixing the funnel leaks or unit economics. | Enforces a strict **"Plumbing First" rule (Days 1–14)**: Fixes cart abandonment, popups, and checkout friction before scaling ad spend. |
 | Operates on subjective aesthetic opinions (*"Let's test this pink banner"*). | Operates on **quantitative metric waterfalls** (Hook Rate $\ge 25\%$, MER $\ge 3.0$, Pop-up $\ge 10\%$, MECLABS Conversion Heuristic). |
 | Overwhelms the client with 50 simultaneous tasks. | Focuses on **The Bottleneck Principle**: Identifies the single biggest constraint in the funnel, fixes it, and moves to the next constraint. |
+
+### 1.1. The AI GTM Maturity Diagnostic (Kyle Poyar & Kyle Norton — 300-Leader 2026 Benchmark)
+Before installing workflows into a client's marketing team, diagnose which of the **5 AI GTM Sophistication Levels** they sit on (surveyed across 300 GTM leaders in Dec 2026; 25% cut marketing headcount and 22% cut agencies to fund AI):
+* **L0 – Exploratory (10%):** Ad-hoc chat prompts; zero workflow changes.
+* **L1 – Reusable Tools (24%):** Shared prompts and standalone custom GPTs/tools.
+* **L2 – Workflow Automation (33%):** Individual agents automating end-to-end tasks (most teams stall here, bolting AI onto old processes without lifting pipeline).
+* **L3 – Infrastructure & Leverage (20%):** Centralized skills library, shared **GTM/Brand Brain context files** (65% adoption), MCP connectors (73%), evals, and QA guardrails.
+* **L4 – Recursively Improving "Self-Driving" System (13%):** Production workflows that pull live market/call signals, run experiments, and improve themselves automatically (e.g., monday.com's RevAI cut demo response from 24h $\rightarrow$ <2 min).
+* **Portability Law:** 7 of the top 10 "must-try" GTM tools changed in 12 months. Always store Brand Brain context and skills in portable Markdown/GitHub files so switching models or platforms takes minutes, not months—and remember: **the leverage is in the research and context layer, never the automated cold-send button**.
 
 ---
 

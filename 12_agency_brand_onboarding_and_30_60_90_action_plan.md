@@ -13,6 +13,15 @@
 | Operates on subjective aesthetic opinions (*"Let's test this pink banner"*). | Operates on **quantitative metric waterfalls** (Hook Rate $\ge 25\%$, MER $\ge 3.0$, Pop-up $\ge 10\%$, MECLABS Conversion Heuristic). |
 | Overwhelms the client with 50 simultaneous tasks. | Focuses on **The Bottleneck Principle**: Identifies the single biggest constraint in the funnel, fixes it, and moves to the next constraint. |
 
+### 1.1. The AI GTM Maturity Diagnostic (Kyle Poyar & Kyle Norton — 300-Leader 2026 Benchmark)
+Before installing workflows into a client's marketing team, diagnose which of the **5 AI GTM Sophistication Levels** they sit on (surveyed across 300 GTM leaders in Dec 2026; 25% cut marketing headcount and 22% cut agencies to fund AI):
+* **L0 – Exploratory (10%):** Ad-hoc chat prompts; zero workflow changes.
+* **L1 – Reusable Tools (24%):** Shared prompts and standalone custom GPTs/tools.
+* **L2 – Workflow Automation (33%):** Individual agents automating end-to-end tasks (most teams stall here, bolting AI onto old processes without lifting pipeline).
+* **L3 – Infrastructure & Leverage (20%):** Centralized skills library, shared **GTM/Brand Brain context files** (65% adoption), MCP connectors (73%), evals, and QA guardrails.
+* **L4 – Recursively Improving "Self-Driving" System (13%):** Production workflows that pull live market/call signals, run experiments, and improve themselves automatically (e.g., monday.com's RevAI cut demo response from 24h $\rightarrow$ <2 min).
+* **Portability Law:** 7 of the top 10 "must-try" GTM tools changed in 12 months. Always store Brand Brain context and skills in portable Markdown/GitHub files so switching models or platforms takes minutes, not months—and remember: **the leverage is in the research and context layer, never the automated cold-send button**.
+
 ---
 
 ## 2. The 2-Tier Agency Deliverable Structure

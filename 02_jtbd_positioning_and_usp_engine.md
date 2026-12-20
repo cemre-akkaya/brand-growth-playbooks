@@ -82,6 +82,12 @@ Generic personas (*"busy managers"*, *"small business owners"*) trigger scroll b
 Buyers naturally fixate on the surface symptom they feel daily (the Focusing Illusion), causing competitors to fight commodity feature wars over the symptom:
 * **The Reframe Move:** Expose the hidden structural root cause underneath the symptom (e.g., patients obsess over *long doctor wait times* $\rightarrow$ root cause is *patients have zero market power or scheduling visibility* $\rightarrow$ positioning shift: *"See open doctors and choose"*). Owning the root cause makes rival feature checklists irrelevant.
 
+#### 8. Information Gaps & Curiosity-Driven Naming (Katelyn Bourgoin / Loewenstein Psychology)
+When there is a personally relevant gap between what a buyer knows and what they want to know, the brain enters detective mode and feels a compulsive mental itch to close the loop:
+* **Rule:** Reveal just enough relevant context to trigger curiosity, hold back the payoff, and **always close the loop** (leaving loops open = trust-destroying clickbait).
+* **Product & Feature Naming:** Replace bland functional labels (*"Productivity Dashboard"*) with outcome-teasing names (*"Second Brain"*) that force the buyer to picture the transformation and click to discover how it works.
+* **Mystery Incentives:** Buyers exert more effort for an uncertain reward than a guaranteed one (e.g., *"Free Mystery Gift"* pop-ups out-convert standard flat welcome discounts).
+
 ### Phase 2: April Dunford's Positioning Architecture (*Obviously Awesome* & *Sales Pitch*)
 Before drafting slogans or launching ads, define the 5 structural positioning pillars and translate them into a high-converting narrative pitch:
 
@@ -130,6 +136,9 @@ Writing that converts is grounded in translation and sensory velocity:
    - Read every headline and bullet point. Ask: *"So what? Why should a busy, skeptical human care?"* Keep drilling down until the statement connects to a fundamental human desire (saving time, making money, protecting health, avoiding embarrassment).
 3. **The 5th-Grade Reading Velocity Standard:**
    - High conversion copy reads effortlessly. Eliminate multi-syllabic academic jargon, complex sentence structures, and passive verbs. Write in short 1- to 2-line conversational bursts.
+4. **Semantic Eco-Labeling: Say "Sustainable," Not "Green" (Science Says / JAMS Sept 2026, 10 Experiments):**
+   - Labeling eco-friendly products **"sustainable"** instead of **"green"** signals *long-term durability* rather than mere environmentalism—driving **+91.9% higher selection** vs. standard options and **+57% higher choice even at a 15% price premium** (\$24.60 vs. \$21.40), regardless of how eco-conscious the buyer is.
+   - *Guardrails:* Effect weakens on single-use goods (e.g., toilet paper). If forced to use *"green"*, pair it with an explicit multi-year durability warranty (e.g., 5–10 year guarantee) and keep pricing above the regular version (low prices undermine perceived sustainability).
 
 ### Phase 6: Behavioral Pricing Architecture (Science Says / Behavioral Economics)
 1. **Precision Number Anchoring:** Avoid round numbers (\$100, \$500, \$1,000). Use specific, non-round numbers (\$97, \$485, \$1,240, or 10.3%). Buyers psychologically interpret precise figures as calculated balance-sheet necessities rather than arbitrary markups.

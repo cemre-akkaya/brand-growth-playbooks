@@ -69,6 +69,7 @@ Flow Trigger Hierarchy:
   - *Wait 2 Days:* **Email 3:** "Welcome Offer Expires in 48 Hours" + Category Best Sellers + FAQ / Guarantee block.
   - *Wait 1 Day:* **SMS 2:** Urgency nudge: *"Your welcome discount expires tonight."*
   - *Wait 1 Day:* **Email 4:** **Plain-Text Founder Letter:** Raw, personal letter from the founder explaining customer service commitments, answering objections, and offering direct help.
+  - **2026 Welcome Flow Velocity & Friction Rules (Well Copy):** (1) **Send every single day** during the initial Welcome window—new leads go cold within days if you wait; (2) **Place the welcome discount code at the TOP of every single email** in the flow so buyers never dig back through their inbox; (3) Add a **Day-14 "Last-Ditch Store Credit" email** for non-buyers (if they haven't converted by Day 14, hit them with your strongest store-credit offer).
 
 ### Flow 2: Site Abandonment Flow (1–2 Emails)
 * **Trigger:** Active on Site.
@@ -341,6 +342,11 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
   - For urgency sends (restocks, flash drops, price drops, last-chance), test a zero-design plain-text email containing strictly **1–2 sentences (<20 words) + 1 primary CTA button**. With zero competing hero banners or product grids, the button absorbs 100% of click intent and outperforms heavily designed HTML templates **9 out of 10 times**.
 * **The Full "Re:" Thread Reply Email Format:**
   - Format high-intent follow-ups (non-openers, cart abandon, flash sale last-chance, restocks) as a genuine reply thread: `Subject: Re: [Original Subject]`, 2–3 casual plain-text sentences at the top, followed directly below by the quoted prior email in light grey text (`"On [Date], [Brand] wrote:"`). Cuts through promotional fatigue and triggers immediate human-thread open reflexes.
+* **The 7 "Unhinged" Pattern-Interrupt Email Formats + Anti-Template Storytelling (Max Sturtevant & Katelyn Bourgoin):**
+  - Break inbox blindness (where every brand sends the same Hero + Product Grid + Shop Now template) by rotating high-curiosity native formats: (1) **Breaking Newspaper Article** (shipping cutoffs/major drops), (2) **Leaked Founder/Team Group Chat or Slack Screenshot**, (3) **Mystery Discount Gamble** (8 codes listed, only 1 works—one shot to test), (4) **Incoming iOS AirDrop Request UI** (founder sending the offer as a file), (5) **Category Breakup Letter** (*"Dear [old product], it's not me, it's you"*), (6) **Native Reddit Thread Layout** (unfiltered review aesthetic), and (7) **Relatable Meme Hero** + **Hero-Section-Only Emails** (all eyes on one CTA).
+  - *No-Top-CTA Narrative Storytelling (Gymshark Teardown):* Remove header buttons completely so subscribers must read through a visceral, relatable emotional moment before reaching a single bottom CTA.
+  - *Subject + Preview Information-Gap Loops (Katelyn Bourgoin):* Open a curiosity loop in the subject line (*"Is what worth it?"*), widen it in preview text (*"Said what?? Am I missing something?"*), and pay it off immediately inside the email.
+  - *Pop-Up Offer Testing Hierarchy (Well Copy):* Validate pop-up offers via plain-text weekly campaign rotations first—top empirical winners: **#1 Mystery Discount**, **#2 Free Gift With Purchase**, and **Flat \$X off consistently beats X% off**.
 * **Anti-Boring Visual Design, Top-Left Pop-Up "X" Pattern Break, & Revenue-Tiered Cadence:**
   - *Anti-Boring Layouts:* Rotate hero structures and product grid formats across sends; whenever body text exceeds 4–5 lines, convert it into an infographic or stat callout block; transform passive email footers into clickable category-button shopping hubs.
   - *Pop-Up Top-Left "X" Pattern Break:* Move the pop-up close `"X"` button to the **top-left corner** instead of top-right—disrupting automatic right-thumb/cursor dismissal muscle memory and forcing an extra half-second of offer comprehension.

@@ -130,6 +130,10 @@ Standard e-commerce pop-ups convert at a dismal 2%–3%. By engineering high-con
 5. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
    - **The Lift:** Configure onsite AI chat assistants to **ask for the visitor's first name** at chat start (never creepily auto-pull full name + surname from account records) and use it naturally. Empirical testing shows **+15.1% purchase intent** and **+35.5% email opt-in**.
    - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**.
+6. **Full-Funnel Behavioral Bias Matrix (TOF / MOF / BOF Audit Checklist):**
+   - **Top of Funnel (Attention):** Orienting response (pattern break), Negativity bias (lead with risk), Frequency illusion & Mere exposure (familiarity), Bizarreness / Von Restorff effect (odd one out), Cocktail party effect (call out buyer identity), Curiosity gap (open loop), Picture superiority (show, don't tell).
+   - **Middle of Funnel (Trust & Desire):** Labour illusion (show the craft/work behind the product), Zeigarnik effect (leave an open loop or progress bar unfinished), Similarity-attraction (mirror buyer identity), Reciprocity (give concrete value first), Narrative transportation (story over feature list), IKEA effect (let buyers customize/build their bundle).
+   - **Bottom of Funnel (Conversion):** Decoy effect (3-tier anchor), Choice overload reduction (trim options), Pain of paying reduction (reframe price, e.g., daily cost or small delivery fee), Default effect (pre-select best-value tier), Zero-price effect (free bonus/gift over small % off), Endowment effect (virtual try-on, quiz preview, or risk-free trial).
 
 ### Phase 7: Prioritizing the Experiment Backlog (PIE Framework)
 Score every potential test from 1 to 10:
