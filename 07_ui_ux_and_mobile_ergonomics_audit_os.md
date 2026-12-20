@@ -57,12 +57,7 @@ On mobile devices, 75% of users navigate with one thumb. Audit the interface aga
 * **The Slide-Out Cart Drawer (Never redirect to a separate cart page):**
   - Keeps the user in their browsing flow.
   - *Elements:* Free shipping progress bar (e.g., *"You are $15 away from Free Express Shipping"*), one-click quantity toggles, and direct Apple Pay / Google Pay / Shop Pay buttons.
-* **The Baymard Institute Checkout Heuristics (Based on 130,000+ Hours of User Testing):**
-  1. **Mandatory Guest Checkout:** Forcing account creation causes **24% of all checkout abandonment**. Always default to guest checkout; offer account creation with a single click *after* the purchase on the thank-you screen.
-  2. **Address Autocomplete (Google Places API):** Typing street addresses on mobile is the #1 friction point. Auto-completing city, state, and zip code reduces form interaction time by 60%.
-  3. **Early Cost Transparency:** Never hide shipping rates or taxes until the final review step. Unexpected costs at step 3 cause 48% of total cart abandonment.
-  4. **Inline Field Validation:** Validate fields in real-time as the user types (green checkmark for valid zip/email) rather than displaying a jarring list of error messages after they click "Submit".
-  5. **Pruning Form Fields:** Every extra form field reduces mobile checkout conversion by ~7%. Collapse Address Line 2 into an optional link.
+* **The Baymard Institute Checkout Heuristics:** Every extra checkout form field cuts mobile conversion by ~7% (collapse Address Line 2 into an optional link). For the full Baymard checkout engineering checklist (Guest Checkout default, Google Places Autocomplete, mobile keypads, inline validation, sticky order summary), see **[Playbook 4: Behavioral CRO Protocol (Phase 4)](04_behavioral_conversion_rate_optimization_cro_protocol.md)**.
 
 ### Phase 4: Trust Architecture & Micro-Interactions
 * **The Security Triangle:** Place security badges (Norton, McAfee, 256-bit SSL), accepted payment icons (Visa, Mastercard, Amex, Klarna, Tabby), and money-back guarantee seals directly below the final checkout button.
@@ -84,12 +79,8 @@ Audit every digital touchpoint against the 10 most critical heuristic conversion
 | **9. Aesthetic-Usability Effect** | Users perceive aesthetically pleasing, well-spaced design as significantly easier to use and inherently more trustworthy. | Enforce consistent 8px spatial grid systems, clean typographic hierarchy, and generous whitespace. High design elevates pricing power. |
 | **10. Goal-Gradient Effect** | People accelerate their efforts as they perceive themselves getting closer to reaching a goal. | Pre-fill checkout progress meters with the first step already marked complete (*"Step 1: Items Reserved ✓"*) to trigger psychological completion drive. |
 
-### Phase 5.1: Precision Design Vocabulary for AI-Assisted UI Prototyping (Demand Curve #355 Standard)
-When using AI models to prototype landing pages, PDPs, or SaaS interfaces, vague outcome prompts (*"Make it feel premium"*, *"Make the cards feel alive"*, *"Make it pop"*) cause models to regress to generic gradients and rounded cards.
-* **Use Exact Technical Taxonomy:** Specify concrete motion physics and component patterns so the model builds what you actually envision:
-  - *Weak prompt:* "Make the product cards feel smooth and alive."
-  - *Precision prompt:* "Stagger the card entrances 40ms apart with `ease-out` spring physics, sticky bottom action bar with 52px tap targets, and inline real-time field validation."
-* **Core Reference Libraries:** Keep `animations.dev/vocabulary` (entrances, exits, easing, spring physics, scroll triggers) and `component.gallery` (60 standardized UI components across 95 design systems) open during design reviews and AI prompting sprints.
+### Phase 5.1: AI-Assisted UI Prototyping Vocabulary (Cross-Reference)
+When prompting AI models to prototype UI/UX interfaces, apply the exact motion-physics and standardized component taxonomy (`animations.dev/vocabulary` & `component.gallery`) in **[Playbook 14: AI-Native GTM, Brand Brain & Marketing Ops OS (Phase 4)](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)**.
 
 ---
 

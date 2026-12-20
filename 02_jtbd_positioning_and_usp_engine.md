@@ -140,10 +140,8 @@ Writing that converts is grounded in translation and sensory velocity:
    - Labeling eco-friendly products **"sustainable"** instead of **"green"** signals *long-term durability* rather than mere environmentalism—driving **+91.9% higher selection** vs. standard options and **+57% higher choice even at a 15% price premium** (\$24.60 vs. \$21.40), regardless of how eco-conscious the buyer is.
    - *Guardrails:* Effect weakens on single-use goods (e.g., toilet paper). If forced to use *"green"*, pair it with an explicit multi-year durability warranty (e.g., 5–10 year guarantee) and keep pricing above the regular version (low prices undermine perceived sustainability).
 
-### Phase 6: Behavioral Pricing Architecture (Science Says / Behavioral Economics)
-1. **Precision Number Anchoring:** Avoid round numbers (\$100, \$500, \$1,000). Use specific, non-round numbers (\$97, \$485, \$1,240, or 10.3%). Buyers psychologically interpret precise figures as calculated balance-sheet necessities rather than arbitrary markups.
-2. **The Decoy Effect (Tiers):** Structure 3 tiers where Tier 2 is clearly designed to make Tier 3 feel like an undeniable bargain.
-3. **Risk-Reversal Reassurance:** Pair every price with an airtight, situational guarantee (*"If you don't save at least 5 hours in your first 14 days, keep the software and we pay you \$100 for your time"*).
+### Phase 6: Behavioral Pricing & Offer Architecture (Cross-Reference)
+Apply Precision Number Anchoring, Decoy Tiers, Absurd Alternatives Price Anchoring, Zero/Dot Typography Elimination, Van Westendorp WTP testing, and Asymmetrical Risk-Reversal Guarantees directly from **[Playbook 8: The Irresistible Offer, Pricing & Packaging OS](08_irresistible_offer_pricing_and_packaging_os.md)**.
 
 ---
 

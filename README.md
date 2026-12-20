@@ -12,6 +12,7 @@ Every framework is synthesized from the world's top 1% growth operators, perform
 * **Lifecycle Retention & CX:** Max Sturtevant (Well Copy - 3.5 Pillars & 10 Core Flows), Chase Dimond (Structured - Plain-Text vs HTML & List Hygiene), Eli Weiss (CX as Primary Retention & Unboxing Magic).
 * **Conversion Copywriting & VoC:** Joanna Wiebe (Copyhackers - Sticky Copy Mining, Rule of One, PAS/AIDA/BAB).
 * **DTC Funnels & Headless PDPs:** Nik Sharma (Sharma Brands - Advertorials, 5-Reasons Listicles, Free Gift Ladders), Grüns & Taika Teams.
+* **AI-Native GTM & Creator Growth:** Kyle Poyar (Growth Unhinged - AI GTM Maturity L0–L4, Gamma 500+/Mo Creator Engine, Clay \$10 CPL B2B Meta), Well Copy "MX" 4-Layer Skill Architecture, ngrok / ZenABM / Frends Self-Driving Workflows.
 
 ---
 
@@ -32,7 +33,7 @@ Then prompt the agent:
 
 ---
 
-## 📚 The 13 Strategic Pillars & Playbooks
+## 📚 The 15 Strategic Pillars & Playbooks
 
 | Playbook | Core Methodology & Frameworks | File |
 | :--- | :--- | :--- |
@@ -50,6 +51,8 @@ Then prompt the agent:
 | **11. E-Commerce & Shopify PDP** | Grüns daily cost model, PLP Quick-Add drawers, Cart Reservation & Delivery dual-clock, Free Gift Ladders | [`11_ecommerce_pdp_and_funnel_architecture_os.md`](11_ecommerce_pdp_and_funnel_architecture_os.md) |
 | **12. Agency Master Onboarding** | Dual-Deliverable architecture: Executive Strategy Blueprint + 30-60-90 Day Modular Action Plan | [`12_agency_brand_onboarding_and_30_60_90_action_plan.md`](12_agency_brand_onboarding_and_30_60_90_action_plan.md) |
 | **13. Executive Measurement & CFO OS** | Big 4 CxO KPIs (CPiS, NIL, CPIL), Two Clocks, xStack Cheat Code, BLS & MMM Trust-but-Verify, 4-Quarter P&L | [`13_executive_measurement_and_cfo_alignment_os.md`](13_executive_measurement_and_cfo_alignment_os.md) |
+| **14. AI-Native GTM & Brand Brain OS** | 5 Levels of AI GTM (L0–L4), 4-Layer "MX" Skill Stack, Portable Markdown Brain, MCP Self-Driving Workflows & QA Gates | [`14_ai_native_gtm_brand_brain_and_marketing_ops_os.md`](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md) |
+| **15. Creator & Partnerships Growth OS** | Gamma 500+/Mo Portfolio (70/20/10), HDYHAU 0.93 WOM Triangulation, 6-Mo Retention CPA, Meta Whitelisting & Briefs | [`15_creator_influencer_and_partnerships_growth_os.md`](15_creator_influencer_and_partnerships_growth_os.md) |
 | **Reference Vault** | Curated video teardowns, swipe files, and creator reels directory | [`CREATOR_VIDEO_REFERENCE_VAULT.md`](CREATOR_VIDEO_REFERENCE_VAULT.md) |
 
 ---
@@ -60,9 +63,9 @@ When taking on any new brand, execute the playbooks along this 7-day chronologic
 * **Day 2:** Voice of Customer Mining (Scraping 100 2/3-star reviews & Reddit, Flaw Mine) ➔ *Playbook 09 & 01*
 * **Day 3:** JTBD Positioning & Switch Analysis (Bob Moesta 4 Forces & Timeline Switch Interviews) ➔ *Playbook 02*
 * **Day 4:** Offer Architecture & Pricing (Grand Slam Bundles, Decoy Sizing, No-Dot Typography) ➔ *Playbook 08 & 11*
-* **Day 5:** Creative Media Matrix (4 Angles, 10 Hooks, 6 Winning Video Formats, 3:2:2 DCT) ➔ *Playbook 03 & 06*
+* **Day 5:** Creative Media Matrix & Creator Portfolio (4 Angles, 10 Hooks, 3:2:2 DCT, Creator Whitelisting) ➔ *Playbook 03, 06 & 15*
 * **Day 6:** PDP, PLP & Funnel Overhaul (Baymard checkout heuristics, 20 Laws of UX, Grüns model) ➔ *Playbook 04, 07 & 11*
-* **Day 7:** Lifecycle Retention & GEO (10 flows, 10%+ popups, Order Confirmation, AI citations) ➔ *Playbook 05 & 10*
+* **Day 7:** Lifecycle Retention, GEO & AI Marketing OS (10 flows, 10%+ popups, AI citations, Brand Brain & 4-Layer Skills) ➔ *Playbook 05, 10 & 14*
 
 ---
 

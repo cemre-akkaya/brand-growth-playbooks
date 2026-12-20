@@ -1,6 +1,6 @@
 # Master Enterprise Brand Growth & Performance Marketing Operating System (2026 Production Standard)
 
-> **Zero-Auth Agent Distribution Bundle:** Complete single-file compilation of all 12 operational playbooks, data connector protocols, creator frameworks, and reference vaults.
+> **Zero-Auth Agent Distribution Bundle:** Complete single-file compilation of all 15 operational playbooks, data connector protocols, creator frameworks, and reference vaults.
 
 ---
 
@@ -18,6 +18,7 @@ Every framework is synthesized from the world's top 1% growth operators, perform
 * **Lifecycle Retention & CX:** Max Sturtevant (Well Copy - 3.5 Pillars & 10 Core Flows), Chase Dimond (Structured - Plain-Text vs HTML & List Hygiene), Eli Weiss (CX as Primary Retention & Unboxing Magic).
 * **Conversion Copywriting & VoC:** Joanna Wiebe (Copyhackers - Sticky Copy Mining, Rule of One, PAS/AIDA/BAB).
 * **DTC Funnels & Headless PDPs:** Nik Sharma (Sharma Brands - Advertorials, 5-Reasons Listicles, Free Gift Ladders), Grüns & Taika Teams.
+* **AI-Native GTM & Creator Growth:** Kyle Poyar (Growth Unhinged - AI GTM Maturity L0–L4, Gamma 500+/Mo Creator Engine, Clay \$10 CPL B2B Meta), Well Copy "MX" 4-Layer Skill Architecture, ngrok / ZenABM / Frends Self-Driving Workflows.
 
 ---
 
@@ -38,7 +39,7 @@ Then prompt the agent:
 
 ---
 
-## 📚 The 13 Strategic Pillars & Playbooks
+## 📚 The 15 Strategic Pillars & Playbooks
 
 | Playbook | Core Methodology & Frameworks | File |
 | :--- | :--- | :--- |
@@ -56,6 +57,8 @@ Then prompt the agent:
 | **11. E-Commerce & Shopify PDP** | Grüns daily cost model, PLP Quick-Add drawers, Cart Reservation & Delivery dual-clock, Free Gift Ladders | [`11_ecommerce_pdp_and_funnel_architecture_os.md`](11_ecommerce_pdp_and_funnel_architecture_os.md) |
 | **12. Agency Master Onboarding** | Dual-Deliverable architecture: Executive Strategy Blueprint + 30-60-90 Day Modular Action Plan | [`12_agency_brand_onboarding_and_30_60_90_action_plan.md`](12_agency_brand_onboarding_and_30_60_90_action_plan.md) |
 | **13. Executive Measurement & CFO OS** | Big 4 CxO KPIs (CPiS, NIL, CPIL), Two Clocks, xStack Cheat Code, BLS & MMM Trust-but-Verify, 4-Quarter P&L | [`13_executive_measurement_and_cfo_alignment_os.md`](13_executive_measurement_and_cfo_alignment_os.md) |
+| **14. AI-Native GTM & Brand Brain OS** | 5 Levels of AI GTM (L0–L4), 4-Layer "MX" Skill Stack, Portable Markdown Brain, MCP Self-Driving Workflows & QA Gates | [`14_ai_native_gtm_brand_brain_and_marketing_ops_os.md`](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md) |
+| **15. Creator & Partnerships Growth OS** | Gamma 500+/Mo Portfolio (70/20/10), HDYHAU 0.93 WOM Triangulation, 6-Mo Retention CPA, Meta Whitelisting & Briefs | [`15_creator_influencer_and_partnerships_growth_os.md`](15_creator_influencer_and_partnerships_growth_os.md) |
 | **Reference Vault** | Curated video teardowns, swipe files, and creator reels directory | [`CREATOR_VIDEO_REFERENCE_VAULT.md`](CREATOR_VIDEO_REFERENCE_VAULT.md) |
 
 ---
@@ -66,9 +69,9 @@ When taking on any new brand, execute the playbooks along this 7-day chronologic
 * **Day 2:** Voice of Customer Mining (Scraping 100 2/3-star reviews & Reddit, Flaw Mine) ➔ *Playbook 09 & 01*
 * **Day 3:** JTBD Positioning & Switch Analysis (Bob Moesta 4 Forces & Timeline Switch Interviews) ➔ *Playbook 02*
 * **Day 4:** Offer Architecture & Pricing (Grand Slam Bundles, Decoy Sizing, No-Dot Typography) ➔ *Playbook 08 & 11*
-* **Day 5:** Creative Media Matrix (4 Angles, 10 Hooks, 6 Winning Video Formats, 3:2:2 DCT) ➔ *Playbook 03 & 06*
+* **Day 5:** Creative Media Matrix & Creator Portfolio (4 Angles, 10 Hooks, 3:2:2 DCT, Creator Whitelisting) ➔ *Playbook 03, 06 & 15*
 * **Day 6:** PDP, PLP & Funnel Overhaul (Baymard checkout heuristics, 20 Laws of UX, Grüns model) ➔ *Playbook 04, 07 & 11*
-* **Day 7:** Lifecycle Retention & GEO (10 flows, 10%+ popups, Order Confirmation, AI citations) ➔ *Playbook 05 & 10*
+* **Day 7:** Lifecycle Retention, GEO & AI Marketing OS (10 flows, 10%+ popups, AI citations, Brand Brain & 4-Layer Skills) ➔ *Playbook 05, 10 & 14*
 
 ---
 
@@ -430,10 +433,8 @@ Writing that converts is grounded in translation and sensory velocity:
    - Labeling eco-friendly products **"sustainable"** instead of **"green"** signals *long-term durability* rather than mere environmentalism—driving **+91.9% higher selection** vs. standard options and **+57% higher choice even at a 15% price premium** (\$24.60 vs. \$21.40), regardless of how eco-conscious the buyer is.
    - *Guardrails:* Effect weakens on single-use goods (e.g., toilet paper). If forced to use *"green"*, pair it with an explicit multi-year durability warranty (e.g., 5–10 year guarantee) and keep pricing above the regular version (low prices undermine perceived sustainability).
 
-### Phase 6: Behavioral Pricing Architecture (Science Says / Behavioral Economics)
-1. **Precision Number Anchoring:** Avoid round numbers (\$100, \$500, \$1,000). Use specific, non-round numbers (\$97, \$485, \$1,240, or 10.3%). Buyers psychologically interpret precise figures as calculated balance-sheet necessities rather than arbitrary markups.
-2. **The Decoy Effect (Tiers):** Structure 3 tiers where Tier 2 is clearly designed to make Tier 3 feel like an undeniable bargain.
-3. **Risk-Reversal Reassurance:** Pair every price with an airtight, situational guarantee (*"If you don't save at least 5 hours in your first 14 days, keep the software and we pay you \$100 for your time"*).
+### Phase 6: Behavioral Pricing & Offer Architecture (Cross-Reference)
+Apply Precision Number Anchoring, Decoy Tiers, Absurd Alternatives Price Anchoring, Zero/Dot Typography Elimination, Van Westendorp WTP testing, and Asymmetrical Risk-Reversal Guarantees directly from **[Playbook 8: The Irresistible Offer, Pricing & Packaging OS](08_irresistible_offer_pricing_and_packaging_os.md)**.
 
 ---
 
@@ -569,7 +570,7 @@ When scaling budgets past the point where "Highest Volume" (Auto-Bid) campaigns 
 #### 4. Cody Plofker's Creative Simplification & Account Hygiene Laws (Jones Road Beauty CMO)
 * **The Creative Simplification Rule:** Stop testing 15 minor hook variations (Meta’s machine learning clusters minor tweaks into the identical asset entity ID). Instead, test **2–3 conceptually radical, completely distinct angles** per sprint.
 * **Net-New CAC (nCAC) & WasteNot Exclusions:** Suppress all existing customer lists (past 180 days) from cold acquisition campaigns. If an ad account reports a $2.5\times$ ROAS but 40% of conversions are existing repeat buyers, the account is merely remarketing to warm leads at high acquisition cost. Track true **Net-New CAC (nCAC)** to ensure real enterprise growth.
-* **Meta Partnership Ads (Whitelisting):** Run top-performing UGC and founder creative directly through creator and influencer handles rather than the brand's corporate handle. Partnership Ads lower CPMs by 20%–35% because users engage with real human profiles rather than corporate logos.
+* **Meta Partnership Ads (Whitelisting):** Run top-performing UGC and founder creative directly through creator and influencer handles rather than the brand's corporate handle. Partnership Ads lower CPMs by 20%–35% because users engage with real human profiles rather than corporate logos. *(Full creator sourcing, brief & whitelisting system in [Playbook 15](15_creator_influencer_and_partnerships_growth_os.md)).*
 
 ### Phase 5: The Quantitative Creative Diagnostic Waterfall (Dara Denney & Cody Plofker Standards)
 Never judge video creative on personal opinions or aesthetic taste. Diagnose the exact failure point using this quantitative metric waterfall:
@@ -630,7 +631,7 @@ Most B2B teams overpay on LinkedIn because they treat Meta like broad consumer t
    - **10% Personalized Interactive Lead Magnets:** Automated diagnostic tools (e.g., a domain-specific ABM grader) that deliver instant account-level value.
 3. **Employee-Led Organic-Style Creative:** Cut 30–60s employee-led videos directly from authentic organic shoots paired with sharp ~50-word statics—bypassing corporate ad blindness.
 4. **1-Hour Speed-to-Lead Territory Routing:** Cap reps at **45–60 target accounts each** and enforce a **<1-hour outbound call/follow-up SLA** armed with AI-enriched account and webinar context.
-5. **Turn Paid Ad Engagement Into Signal-Based Outbound (Kyle Poyar / ZenABM Standard):** Every Monday, pull companies engaging with your ABM/LinkedIn ads ranked by stage (`Interested` $\rightarrow$ `Aware` by impressions), auto-exclude customers/open demos, AI-qualify headcount & active ad count, and route up to 4 verified contacts per account into **intent-matched sequences** based on the exact ad theme they engaged with. **Critical AI Rule:** *Never let AI write "personalizations" (they read cringe and off-mark)*—use AI strictly for research, qualification, and intent routing, with human approval before sending. Benchmark: **4.87% reply rate / 3.63% positive reply rate** across 793 accounts.
+5. **Turn Paid Ad Engagement Into Signal-Based Outbound (Kyle Poyar / ZenABM Standard):** Every Monday, pull companies engaging with your ABM/LinkedIn ads ranked by stage (`Interested` $\rightarrow$ `Aware` by impressions), auto-exclude customers/open demos, AI-qualify headcount & active ad count, and route up to 4 verified contacts per account into **intent-matched sequences** based on the exact ad theme they engaged with. **Critical AI Rule:** *Never let AI write "personalizations" (they read cringe and off-mark)*—use AI strictly for research, qualification, and intent routing, with human approval before sending. Benchmark: **4.87% reply rate / 3.63% positive reply rate** across 793 accounts. *(Full AI workflow architecture in [Playbook 14](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)).*
 
 ### Phase 10: AI Creative QA Gate & Platform Policy Guardrails (Demand Curve #356)
 * **The "Slow Down to Speed Up" AI QA Gate:** Generative AI compresses creative *production* time, **not** quality assurance. Enforce a mandatory human QA gate (copy accuracy, hallucination/artifact check, unoccluded CTAs, brand compliance) before any AI-produced ad receives budget. Shipping unreviewed AI variations burns \$5K+ on sloppy execution and produces zero valid creative learnings.
@@ -810,19 +811,14 @@ Standard e-commerce pop-ups convert at a dismal 2%–3%. By engineering high-con
    - In the slide-out cart drawer and checkout, insert a dual-timer block:
      - *"Your cart items are reserved for 14:59 minutes"* (Loss Aversion / anti-procrastination).
      - *"Order within 2 hrs 14 mins to receive it by Tuesday, Nov 18"* (Instant delivery certainty that dissolves the #1 hesitation).
-2. **The Asymmetrical Decoy Sizing Arbitrage (PDP):**
-   - For multi-size products: price the small size at 45 AED / $25, and price the 2.5x larger size at **50 AED / $28** (only 5 AED / $3 more).
-   - Exploits asymmetric dominance: framing the large size as an obvious bargain, shifting 80%+ of transactions to the higher tier and maximizing gross margin dollars.
-3. **Price Typography & Cognitive Friction Elimination:**
-   - **Remove all decimal points and trailing zeros:** Write **`$49`** or **`49 AED`**, never **`$49.00`** or **`49.00 AED`**.
-   - Shorter character length and fewer phonological syllables in the brain directly reduce perceived price magnitude.
-4. **The Sludge vs. Good Friction Audit (Katelyn Bourgoin / Behavioral Economics):**
+2. **Pricing Psychology & Decoy Sizing (Cross-Reference):** Apply Asymmetrical Decoy Sizing Arbitrage ("5 AED / \$3 Rule") and Zero/Dot Price Typography Elimination (`$49`, never `$49.00`) from **[Playbook 8: Offer & Pricing OS (Phase 4)](08_irresistible_offer_pricing_and_packaging_os.md)**.
+3. **The Sludge vs. Good Friction Audit (Katelyn Bourgoin / Behavioral Economics):**
    - **Purge Toxic "Sludge":** Audit and eliminate malicious friction designed to trap buyers (hidden rebates, buried cancellation flows, surprise auto-renewals). Sludge inflates short-term retention metrics while permanently destroying trust, LTV, and referrals—adopt proactive renewal reminders (SparkToro model).
    - **Deploy Calibrated "Good Friction":** Not all friction hurts conversion. High-ticket offers (e.g., \$100K engagements) *lose* trust with reckless 1-click checkout. Use **multi-step forms** (+10%+ conversion vs. single-step because perceived effort per step is tiny) and **gamified pop-ups** (spin-to-win ~2x opt-in rate) where micro-effort builds psychological commitment.
-5. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
+4. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
    - **The Lift:** Configure onsite AI chat assistants to **ask for the visitor's first name** at chat start (never creepily auto-pull full name + surname from account records) and use it naturally. Empirical testing shows **+15.1% purchase intent** and **+35.5% email opt-in**.
-   - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**.
-6. **Full-Funnel Behavioral Bias Matrix (TOF / MOF / BOF Audit Checklist):**
+   - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**. *(Full AI guardrails in [Playbook 14](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)).*
+5. **Full-Funnel Behavioral Bias Matrix (TOF / MOF / BOF Audit Checklist):**
    - **Top of Funnel (Attention):** Orienting response (pattern break), Negativity bias (lead with risk), Frequency illusion & Mere exposure (familiarity), Bizarreness / Von Restorff effect (odd one out), Cocktail party effect (call out buyer identity), Curiosity gap (open loop), Picture superiority (show, don't tell).
    - **Middle of Funnel (Trust & Desire):** Labour illusion (show the craft/work behind the product), Zeigarnik effect (leave an open loop or progress bar unfinished), Similarity-attraction (mirror buyer identity), Reciprocity (give concrete value first), Narrative transportation (story over feature list), IKEA effect (let buyers customize/build their bundle).
    - **Bottom of Funnel (Conversion):** Decoy effect (3-tier anchor), Choice overload reduction (trim options), Pain of paying reduction (reframe price, e.g., daily cost or small delivery fee), Default effect (pre-select best-value tier), Zero-price effect (free bonus/gift over small % off), Endowment effect (virtual try-on, quiz preview, or risk-free trial).
@@ -1247,12 +1243,8 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
 
 ---
 
-## 5.4. The 4-Layer AI Email Skill Architecture (Well Copy "MX" Blueprint)
-When encoding lifecycle retention workflows into an autonomous AI agent or skill (e.g., Claude / Antigravity skills), never stuff brand voice, SOPs, and swipe files into one monolithic prompt. Separate the architecture into **4 modular layers**:
-1. **Layer 1 — Router:** Classifies the incoming task (Campaign, Flow, Audit, Pop-up, or QA) and loads only the exact procedure needed.
-2. **Layer 2 — Procedures (SOPs):** Deterministic step-by-step execution playbooks (angle selection, brief generation, copy drafting, wireframe blocks, compliance checks).
-3. **Layer 3 — References:** Proven swipe libraries, SMS/subject-line formulas, layout frameworks, and Klaviyo deliverability/suppression specs.
-4. **Layer 4 — Brand Brain Memory:** Persistent brand-specific ground truth (customer research, VoC reviews, approved voice rules, forbidden phrases, and gold-standard sample copy).
+## 5.4. Autonomous AI Email Skill Architecture (Cross-Reference)
+When encoding this retention engine into an AI agent or Claude/Antigravity skill, use the **4-Layer Modular Skill Stack** (Layer 1 Router $\rightarrow$ Layer 2 Procedures $\rightarrow$ Layer 3 References $\rightarrow$ Layer 4 Brand Brain Memory — Well Copy "MX" Blueprint) documented in **[Playbook 14: AI-Native GTM, Brand Brain & Marketing Ops OS (Phase 2)](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)**.
 
 ---
 
@@ -1420,13 +1412,8 @@ With Meta launching **Muse** (its personal AI agent inside Instagram DMs) to org
 * **Include Explicit Machine-Readable Text:** Put exact product names, SKUs, and step numbers in captions and on-screen text overlays so DM agents accurately pull your brand into user shopping lists.
 * **B2B Attribution Warning (LinkedIn):** Vanity metrics (impressions, likes, followers) serve influencers, not founders—and ~40% of LinkedIn posts are now AI-generated noise. Track only two B2B founder numbers: (1) which exact post, DM, or comment originated each closed client, and (2) the time/cash investment required to acquire them.
 
-### Gamma's 500+/Month Creator Engine (\$0 $\rightarrow$ \$100M ARR — Kyle Poyar Standard)
-Gamma scaled to \$100M ARR with **1 in 3 new signups driven by creators** by treating creator marketing as a quantitative growth channel rather than PR sponsorships:
-* **The 3 Creator Archetypes (Sequenced):** (1) **Pro Creators** (domain credibility and trust—*always start here*), (2) **UGC Creators** (high-volume native format execution), and (3) **Customers** (unfiltered authenticity).
-* **Dark-Social Attribution Triangulation:** Never force reach-killing tracked UTM links inside organic social posts. Pipe a mandatory, **randomized onboarding HDYHAU** (*"How did you hear about us?"*) survey directly into your revenue warehouse. Because social and word-of-mouth show a **0.93 correlation**, credit ~20% of self-reported WOM back to creator campaigns.
-* **Power-Law Cohort Economics & 70/20/10 Budget Split:** Judge creators at the **cohort level**, never post-by-post (the top post generates **900x** the views of the worst, and the top 20% of posts drive 2/3 of total views). Allocate budget **70% low-cost / 20% mid-tier / 10% experimental** to capture asymmetric viral upside.
-* **Optimize for 6-Month Retained Subscribers (Not CPMs):** **YouTube** drove **41% of paid subscribers at 1/4 of TikTok's CPA** while compounding long-tail SEO/AEO discovery; **LinkedIn** delivered the highest 6-month subscriber retention.
-* **Roster Refresh & Operating Structure:** Proactively rotate out **~70% of your creator roster** once repeat-creator CPMs spike 4–5x from audience saturation. Pair an internal **Partnerships Lead** with a **Growth/Data Lead**, and hire platform- or country-specialist agencies rather than generalist influencer shops.
+### Creator, Influencer & Partnerships Portfolio Engine (Cross-Reference)
+For scaling 500+/month creator partnerships (Gamma's 3 archetypes, 70/20/10 cohort budgeting, HDYHAU 0.93 WOM triangulation, YouTube/LinkedIn 6-month retention optimization, ~70% roster refresh, and Meta Partnership Ad whitelisting), execute **[Playbook 15: Creator, Influencer & Partnerships Growth OS](15_creator_influencer_and_partnerships_growth_os.md)**.
 
 ### 2026 Platform Distribution Guardrails (Meta AI Labels & Warm LinkedIn Outbound)
 * **Meta Unlabeled Realistic AI Reach Penalty:** Facebook and Instagram now strip non-follower discovery reach (and impose repeat-offender account restrictions) on realistic AI-generated photo, video, or audio missing Meta's native **"AI label"**. Always apply native disclosure labels to realistic synthetic assets.
@@ -1536,12 +1523,7 @@ On mobile devices, 75% of users navigate with one thumb. Audit the interface aga
 * **The Slide-Out Cart Drawer (Never redirect to a separate cart page):**
   - Keeps the user in their browsing flow.
   - *Elements:* Free shipping progress bar (e.g., *"You are $15 away from Free Express Shipping"*), one-click quantity toggles, and direct Apple Pay / Google Pay / Shop Pay buttons.
-* **The Baymard Institute Checkout Heuristics (Based on 130,000+ Hours of User Testing):**
-  1. **Mandatory Guest Checkout:** Forcing account creation causes **24% of all checkout abandonment**. Always default to guest checkout; offer account creation with a single click *after* the purchase on the thank-you screen.
-  2. **Address Autocomplete (Google Places API):** Typing street addresses on mobile is the #1 friction point. Auto-completing city, state, and zip code reduces form interaction time by 60%.
-  3. **Early Cost Transparency:** Never hide shipping rates or taxes until the final review step. Unexpected costs at step 3 cause 48% of total cart abandonment.
-  4. **Inline Field Validation:** Validate fields in real-time as the user types (green checkmark for valid zip/email) rather than displaying a jarring list of error messages after they click "Submit".
-  5. **Pruning Form Fields:** Every extra form field reduces mobile checkout conversion by ~7%. Collapse Address Line 2 into an optional link.
+* **The Baymard Institute Checkout Heuristics:** Every extra checkout form field cuts mobile conversion by ~7% (collapse Address Line 2 into an optional link). For the full Baymard checkout engineering checklist (Guest Checkout default, Google Places Autocomplete, mobile keypads, inline validation, sticky order summary), see **[Playbook 4: Behavioral CRO Protocol (Phase 4)](04_behavioral_conversion_rate_optimization_cro_protocol.md)**.
 
 ### Phase 4: Trust Architecture & Micro-Interactions
 * **The Security Triangle:** Place security badges (Norton, McAfee, 256-bit SSL), accepted payment icons (Visa, Mastercard, Amex, Klarna, Tabby), and money-back guarantee seals directly below the final checkout button.
@@ -1563,12 +1545,8 @@ Audit every digital touchpoint against the 10 most critical heuristic conversion
 | **9. Aesthetic-Usability Effect** | Users perceive aesthetically pleasing, well-spaced design as significantly easier to use and inherently more trustworthy. | Enforce consistent 8px spatial grid systems, clean typographic hierarchy, and generous whitespace. High design elevates pricing power. |
 | **10. Goal-Gradient Effect** | People accelerate their efforts as they perceive themselves getting closer to reaching a goal. | Pre-fill checkout progress meters with the first step already marked complete (*"Step 1: Items Reserved ✓"*) to trigger psychological completion drive. |
 
-### Phase 5.1: Precision Design Vocabulary for AI-Assisted UI Prototyping (Demand Curve #355 Standard)
-When using AI models to prototype landing pages, PDPs, or SaaS interfaces, vague outcome prompts (*"Make it feel premium"*, *"Make the cards feel alive"*, *"Make it pop"*) cause models to regress to generic gradients and rounded cards.
-* **Use Exact Technical Taxonomy:** Specify concrete motion physics and component patterns so the model builds what you actually envision:
-  - *Weak prompt:* "Make the product cards feel smooth and alive."
-  - *Precision prompt:* "Stagger the card entrances 40ms apart with `ease-out` spring physics, sticky bottom action bar with 52px tap targets, and inline real-time field validation."
-* **Core Reference Libraries:** Keep `animations.dev/vocabulary` (entrances, exits, easing, spring physics, scroll triggers) and `component.gallery` (60 standardized UI components across 95 design systems) open during design reviews and AI prompting sprints.
+### Phase 5.1: AI-Assisted UI Prototyping Vocabulary (Cross-Reference)
+When prompting AI models to prototype UI/UX interfaces, apply the exact motion-physics and standardized component taxonomy (`animations.dev/vocabulary` & `component.gallery`) in **[Playbook 14: AI-Native GTM, Brand Brain & Marketing Ops OS (Phase 4)](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)**.
 
 ---
 
@@ -2294,14 +2272,8 @@ Design the post-purchase thank-you page upsell:
 | Operates on subjective aesthetic opinions (*"Let's test this pink banner"*). | Operates on **quantitative metric waterfalls** (Hook Rate $\ge 25\%$, MER $\ge 3.0$, Pop-up $\ge 10\%$, MECLABS Conversion Heuristic). |
 | Overwhelms the client with 50 simultaneous tasks. | Focuses on **The Bottleneck Principle**: Identifies the single biggest constraint in the funnel, fixes it, and moves to the next constraint. |
 
-### 1.1. The AI GTM Maturity Diagnostic (Kyle Poyar & Kyle Norton — 300-Leader 2026 Benchmark)
-Before installing workflows into a client's marketing team, diagnose which of the **5 AI GTM Sophistication Levels** they sit on (surveyed across 300 GTM leaders in Dec 2026; 25% cut marketing headcount and 22% cut agencies to fund AI):
-* **L0 – Exploratory (10%):** Ad-hoc chat prompts; zero workflow changes.
-* **L1 – Reusable Tools (24%):** Shared prompts and standalone custom GPTs/tools.
-* **L2 – Workflow Automation (33%):** Individual agents automating end-to-end tasks (most teams stall here, bolting AI onto old processes without lifting pipeline).
-* **L3 – Infrastructure & Leverage (20%):** Centralized skills library, shared **GTM/Brand Brain context files** (65% adoption), MCP connectors (73%), evals, and QA guardrails.
-* **L4 – Recursively Improving "Self-Driving" System (13%):** Production workflows that pull live market/call signals, run experiments, and improve themselves automatically (e.g., monday.com's RevAI cut demo response from 24h $\rightarrow$ <2 min).
-* **Portability Law:** 7 of the top 10 "must-try" GTM tools changed in 12 months. Always store Brand Brain context and skills in portable Markdown/GitHub files so switching models or platforms takes minutes, not months—and remember: **the leverage is in the research and context layer, never the automated cold-send button**.
+### 1.1. The AI GTM Maturity Diagnostic (Cross-Reference)
+Before installing workflows into a client's marketing team, score them on the **5 Levels of AI GTM Sophistication (L0–L4)** and apply the **4-Layer Brand Brain + Portable Markdown Law** in **[Playbook 14: AI-Native GTM, Brand Brain & Marketing Ops OS](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)**.
 
 ---
 
@@ -2596,6 +2568,268 @@ Include the exact agency incentive restructuring required to move partners onto 
 
 ### STEP 4: "Trust, But Verify" Geo Holdout Blueprint
 Design a 1-page scientific holdout experiment for the single highest-risk channel (market pairing criteria, separate campaign-per-cell rule, ramp-up/cool-down window, internal outcome tracking, and decision thresholds to cut vs. scale).
+```
+
+---
+
+# Playbook 14: AI-Native GTM, Brand Brain & Marketing Ops OS
+**Version:** 1.0 (2026 Production Standard — Well Copy "MX", Kyle Poyar & Demand Curve Synthesis)  
+**Objective:** Move lean marketing and GTM teams from ad-hoc AI prompting ("AI clutter") to portable, modular, self-driving AI systems — powered by a structured 4-Layer Brand Brain, MCP-connected workflows, and strict human QA guardrails.
+
+---
+
+## 1. The Expert Mindset: What Amateurs Build vs. What Top 1% AI Operators Build
+
+| Amateur "AI Clutter" Approach | Top 1% AI-Native GTM Operating System |
+| :--- | :--- |
+| Dumps brand guidelines, SOPs, and examples into one giant chat prompt. | Separates systems into a **4-Layer Modular Skill Architecture** (Router $\rightarrow$ Procedures $\rightarrow$ References $\rightarrow$ Brand Brain Memory). |
+| Bolts AI onto old habits (e.g., letting AI spam "personalized" cold emails at scale). | Uses AI for **research, context synthesis, and intent routing**, never the automated cold-send button or cringe AI personalizations. |
+| Locks brand knowledge inside proprietary SaaS vendor UIs. | Stores Brand Brain context, keyword registries, and skills in **portable Markdown / GitHub files** so switching AI models takes minutes. |
+| Ships raw AI-generated ads and pages straight to live budget. | Enforces a mandatory **"Slow Down to Speed Up" Human QA Gate** before any AI asset gets spend. |
+| Runs static competitive slides and monthly manual SEO checks. | Runs **self-driving weekly workflows** via MCP (auto-updating battlecards, 20 SEO/AEO experiments/week, signal-based outbound). |
+
+---
+
+## 2. Intake Architecture: What to Extract Before Building a Brand Brain
+
+1. **Voice & Identity Ground Truth:** Top 10 best-performing emails, ads, and sales pages; explicit list of forbidden words/cliches; founder interviews.
+2. **Customer & Market Truth:** Raw 2-star and 3-star competitor reviews (Playbook 01), VoC survey transcripts (Playbook 09), and recorded sales-call transcripts (Gong / Sybill).
+3. **Offer & Economic Guardrails:** Unit economics / margin floors (Playbook 13), pricing/bundle rules (Playbook 08), and compliance constraints (EU DSA, PDPL, claims rules).
+4. **Current Tool & Workflow Map:** CRM (HubSpot/Salesforce), ESP (Klaviyo), analytics (GA4/GSC/Ahrefs/Profound), ad platforms, and where hours are wasted weekly.
+
+---
+
+## 3. The 4-Phase AI-Native GTM Execution Framework
+
+### Phase 1: The 5 Levels of AI GTM Maturity Diagnostic (Kyle Poyar & Kyle Norton — 300-Leader 2026 Study)
+Before installing workflows, benchmark where the team sits on the 5-level AI GTM sophistication curve (in late 2026, >70% of teams see a boost, **25% cut marketing headcount**, and **22% cut agencies/contractors** to fund AI):
+
+| Level | Share of Teams | Operational Reality | Strategic Upgrade Needed |
+| :--- | :---: | :--- | :--- |
+| **L0 – Exploratory** | 10% | Ad-hoc chat prompts; zero workflow changes. | Extract Brand Brain + standardize top 3 repeatable prompts. |
+| **L1 – Reusable Tools** | 24% | Shared prompts and standalone custom GPTs/tools. | Convert static prompts into 4-layer modular skills. |
+| **L2 – Workflow Automation** | 33% | Individual agents automating isolated tasks (where most teams stall without lifting pipeline). | Build centralized skills library, shared context, and QA evals. |
+| **L3 – Infrastructure & Leverage** | 20% | Centralized deployment, **shared Brand Brain files** (65% adoption), **custom skills** (79%), **MCP connectors** (73%), and QA evals. | Connect live market/call feedback loops so workflows self-improve. |
+| **L4 – Recursively Improving ("Self-Driving")** | 13% | Production loops that ingest real calls, search data, and ad signals to update themselves automatically (e.g., monday.com RevAI cut demo response from 24h $\rightarrow$ <2 min). | Expand into adjacent GTM functions and maintain human taste oversight. |
+
+* **The Portability Law:** **7 of the top 10 "must-try" GTM tools changed within 12 months** (e.g., Claude Code hit 73% GTM adoption, alongside Profound, Cursor, Monaco, Grok Bot). Keep all Brand Brain memory, procedures, and skill definitions in **plain Markdown / GitHub** so migrating to the next winning model or platform takes minutes, never months.
+* **The Context-Not-Spam Law:** AI-generated outbound sequences at volume made reply rates *worse*, not better. **The leverage is in the research and context layer, never the send button.**
+
+---
+
+### Phase 2: The 4-Layer Modular AI Skill Architecture (Well Copy "MX" Blueprint)
+Never cram strategy, copywriting rules, examples, and brand tone into one monolithic system prompt. Structure every marketing/GTM AI skill into **4 clean, decoupled layers**:
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   THE 4-LAYER AI MARKETING SKILL STACK                      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│  Layer 1 — ROUTER        │ Classifies request (Campaign, Flow, Ad Brief,    │
+│                          │ Audit, QA) & loads ONLY the required SOP module. │
+├──────────────────────────┼──────────────────────────────────────────────────┤
+│  Layer 2 — PROCEDURES    │ Deterministic step-by-step SOPs (angle picking,  │
+│                          │ wireframing, drafting, compliance & QA checks).  │
+├──────────────────────────┼──────────────────────────────────────────────────┤
+│  Layer 3 — REFERENCES    │ Proven swipe files, hook archetypes, SMS/subject │
+│                          │ formulas, layout blocks, deliverability specs.   │
+├──────────────────────────┼──────────────────────────────────────────────────┤
+│  Layer 4 — BRAND BRAIN   │ Persistent brand truth: VoC transcripts, 2-star  │
+│                          │ competitor flaws, approved voice rules, banned   │
+│                          │ words, and gold-standard approved sample copy.   │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+* **Why 4 Layers Beat Monolithic Prompts:** You can swap Layer 4 (Brand Brain) to deploy the exact same top-1% marketing OS across a new client or brand in days, while updating Layer 3 (References) every week without breaking Layer 2 (Procedures).
+
+---
+
+### Phase 3: The 3 Proven Self-Driving Production Workflows (2026 Operator Standard)
+
+#### Workflow A: Self-Updating Competitive Battlecards via MCP (Hugo Pereira — Frends & GitBook)
+Static competitor slides rot within 30 days. Replace them with **3 weekly backend agents** (lifted win rate and average deal size):
+1. **Researcher Agent:** Crawls competitor websites, pricing pages, and news weekly via Perplexity.
+2. **Sales Analyst Agent:** Parses all recorded sales calls mentioning tracked competitors to output live win/loss rates, average deal size, and open pipeline per rival.
+3. **Positioning Copywriter Agent:** Refreshes per-competitor battlecards, differentiator POVs, and objection handlers weekly.
+4. **Zero-Friction Distribution (Claude MCP):** Expose the live battlecards via an MCP connector straight inside Claude and outbound tools (e.g., Lemlist) so reps pull current differentiators without logging into another dashboard.
+
+#### Workflow B: Signal-Based Outbound From Paid Ad Engagement (Emilia Korczynska — ZenABM)
+Converts ABM ad impressions into high-reply outbound without burning domain reputation (**4.87% reply rate / 3.63% positive reply rate** across 793 companies and 2,072 contacts):
+1. **Monday Account Pull:** Pull every company that engaged with LinkedIn/ABM ads over the past 90 days, ranked by stage (`Interested` $\rightarrow$ `Aware` by impressions) plus cold companies whose own ad volume is rising.
+2. **Auto-Exclusion Shield:** Automatically drop existing customers, already-contacted accounts, and accounts with open demos/trials.
+3. **AI Qualification & Contact Fill:** AI checks firmographics/headcount (Perplexity) and active ad thresholds, pulls up to 4 verified contacts per company (CRM first, then enrichment).
+4. **Intent-Matched Routing (NO AI "Personalizations"):** Route accounts into sequences matched to the **specific ad theme they engaged with**. **Hard Rule:** *Never let AI write "personalizations" (they read cringe and off-mark).* Use AI strictly for research and intent routing, with human approval before sending via API (Smartlead / Unipile).
+
+#### Workflow C: The Self-Driving SEO/AEO Experiment Factory (Sam Richard — ngrok)
+Scaled experiment velocity from **2–3/month $\rightarrow$ 20/week** and lifted **organic traffic +30%**:
+1. **GitHub Keyword & Instruction Registry:** Store master keywords/prompts and agent rules in GitHub Markdown (full version history shared by humans and AI).
+2. **Weekly Sales-Call Term Sync:** Extract recurring prospect phrasing from sales calls (Sybill/Gong) weekly; run monthly pruning of dead terms (human approves deletions).
+3. **MCP-Connected Experiment Loop:** Wire the registry via MCP/API to Search Console, Ahrefs, Profound, and GA4 so Claude runs weekly technical/AEO experiments (`LLMs.txt`, H1/H2 structure, compare pages, "Top 10" pages, bottom-of-page agent FAQs) while humans write core editorial content. Review weekly so AI does not over-niche keywords and dilute head rankings.
+
+---
+
+### Phase 4: AI Execution Guardrails, Creative QA & Precision Prompting
+1. **The "Slow Down to Speed Up" AI Creative QA Gate (Demand Curve #356):**
+   - Generative AI compresses creative *production* time, **not** quality assurance. Enforce a mandatory human QA checklist (factual accuracy, visual artifacts, legible/unoccluded CTAs, brand compliance) before any AI-produced ad receives budget. Shipping unreviewed AI variations burns \$5K+ on sloppy execution and yields zero valid learnings.
+2. **Precision Design Vocabulary for AI-Assisted UI Prototyping (Demand Curve #355):**
+   - Vague aesthetic prompts (*"Make it feel premium"*, *"Make the cards pop"*) cause AI models to output generic gradient templates.
+   - Use exact technical taxonomy (motion physics + standardized component names): e.g., *"Stagger card entrances 40ms apart with `ease-out` spring physics, sticky bottom action bar with 52px tap targets, inline real-time field validation."*
+   - Reference libraries: `animations.dev/vocabulary` (entrances, exits, easing, spring physics) and `component.gallery` (60 standardized UI components across 95 design systems).
+3. **AI Chatbot Name Personalization Guardrails (Science Says, Aug 2026 — N=1,826):**
+   - Configure onsite AI assistants to **ask for the visitor's first name** at chat start (never auto-pull full name + surname from account records) and use it naturally $\rightarrow$ **+15.1% purchase intent** and **+35.5% email opt-in**.
+   - *Two hard limits:* The lift vanishes completely if product recommendations are wrong, and **repeating a customer's name twice in one sentence reverses the effect (+86.3% annoyance, -12.1% helpfulness)**.
+4. **Meta Unlabeled Realistic AI Reach Penalty:**
+   - Facebook and Instagram strip non-follower discovery reach (and restrict repeat accounts) on realistic AI-generated photo, video, or audio missing Meta's native **"AI label"**. Always apply native disclosure labels.
+
+---
+
+## 4. The Drop-in AI Growth OS & Brand Brain Installer Prompt (Copy & Paste)
+
+```markdown
+You are a Principal AI Marketing Systems Architect specializing in moving lean 1–5 person GTM teams from L0/L1 ad-hoc prompting to L3/L4 self-driving AI Growth OS installations.
+
+I want you to design a complete 4-Week Brand Brain & AI Growth OS Installation for:
+- Brand Name: {{BRAND_NAME}}
+- Business Model: [SPECIFY: D2C E-Commerce OR B2B SaaS/Services]
+- Team Size & Current Tools: {{TEAM_AND_TOOLS}}
+- Top 3 Weekly Marketing Bottlenecks: {{BOTTLENECKS}}
+
+Deliver an implementation-ready blueprint following this 4-step framework:
+
+### STEP 1: AI GTM Maturity Diagnostic (L0–L4)
+1. Score {{BRAND_NAME}}'s current level (L0–L4) and identify where they are bolting AI onto broken legacy processes.
+2. Flag any "AI clutter" tools or spammy automation habits to cut immediately.
+
+### STEP 2: The Portable Layer-4 Brand Brain File Tree
+Design the exact Markdown/GitHub folder structure for {{BRAND_NAME}}'s Brand Brain:
+- Voice rules, tone boundaries, and forbidden AI-slop words.
+- VoC customer truths, 2-star competitor flaws, and winning proof points.
+- Offer, pricing, and compliance guardrails.
+
+### STEP 3: The 4-Layer Skill Blueprint (Top 3 High-ROI Workflows)
+Architect 3 modular skills (Router -> Procedures -> References -> Brand Brain) tailored to {{BRAND_NAME}}'s top bottlenecks, specifying exact MCP/API data connectors (CRM, Klaviyo, GSC/Ahrefs/Profound, Call Recorder) and human-in-the-loop approval gates.
+
+### STEP 4: QA Guardrails & 4-Week Rollout Schedule
+Define:
+- The mandatory pre-spend Human QA checklist for AI creative/copy.
+- Week-by-week rollout milestones (Week 1 Brand Brain Extraction -> Week 2 Skill Build -> Week 3 Live Calibration -> Week 4 Team Handover & Weekly Self-Improvement Loop).
+```
+
+---
+
+# Playbook 15: Creator, Influencer & Partnerships Growth OS
+**Version:** 1.0 (2026 Production Standard — Gamma, Dara Denney & Cody Plofker Synthesis)  
+**Objective:** Build a repeatable, quantitative creator and influencer acquisition engine that scales from first partnerships to 500+ monthly creator posts, amplifies winners via paid whitelisting, and measures true retained-customer ROI without reach-killing tracking links.
+
+---
+
+## 1. The Expert Mindset: What Amateurs Do vs. What Top 1% Creator Growth Teams Do
+
+| Amateur Influencer Approach | Top 1% Creator Portfolio Operator |
+| :--- | :--- |
+| Treats creators like one-off PR sponsorships and hopes one post goes viral. | Runs creators like a **venture portfolio** (70/20/10 budget split) judged strictly at the **monthly cohort level**. |
+| Forces creators to drop tracked UTM links/codes in posts (killing algorithm reach) and judges ROI by last-click links. | Removes reach-killing links and triangulates impact via **mandatory randomized onboarding HDYHAU** piped to the revenue warehouse + WOM correlation. |
+| Optimizes for cheap upfront CPMs and TikTok views. | Optimizes strictly for **6-month retained paying customers / subscribers** (where YouTube & LinkedIn routinely crush TikTok CPA). |
+| Sends either vague 2-line briefs or stiff word-for-word corporate scripts. | Sends **under-1-page "Sweet Spot" briefs** with loose talking points and mandatory visual demos so creators keep 3x higher natural cadence. |
+| Lets the same 20 creators post forever until audience fatigue spikes CPMs 5x. | Proactively refreshes **~70% of the creator roster** as repeat-creator CPMs climb, and whitelists winning assets as **Meta Partnership Ads**. |
+
+---
+
+## 2. Intake Architecture: What Data to Demand Before Launching
+
+1. **Unit Economics & Target Payback:** Target nCAC, 6-month LTV/retention benchmark, and gross margin floor (from Playbook 13).
+2. **Core Winning Angles & Proof Points:** Top 4 proven messaging angles and customer "Aha" moments (from Playbooks 02, 03, and 09).
+3. **Onboarding / Post-Purchase Attribution Setup:** Randomized HDYHAU survey live on checkout or signup screen, wired directly into your CRM / revenue warehouse.
+4. **Channel Priority:** Primary discovery + retention platforms for your ICP (e.g., YouTube + LinkedIn for B2B/prosumer; TikTok + Instagram Reels + YouTube Shorts for D2C).
+
+---
+
+## 3. The 6-Phase Creator & Partnerships Execution Framework
+
+### Phase 1: The 3 Creator Archetypes & Launch Sequencing (Gamma \$0 $\rightarrow$ \$100M ARR Standard — Kyle Poyar)
+Gamma scaled to \$100M ARR with **1 in 3 new signups driven by creators** by sequencing three distinct creator archetypes in order:
+1. **Pro Creators (Domain Authorities — *ALWAYS Start Here*):** Respected niche educators, industry pros, and credible practitioners. They establish instant category trust and provide authoritative reference content before you chase mass reach.
+2. **UGC Creators (Format Specialists):** High-velocity native creators hired for volume, fast hook testing, and repeatable platform-native production.
+3. **Real Customers (Unscripted Advocates):** Authentic buyer stories, unboxings, and workflow demos that eliminate skepticism and fuel mid-funnel retargeting.
+
+---
+
+### Phase 2: The "Sweet Spot" Creator Brief & Deliverable Spec (Dara Denney Standard)
+Avoid the twin traps of vague briefs (off-message fluff) and rigid scripts (robotic ads users skip in 0.5 seconds):
+* **Strictly Under 1 Page:** Creators will not read dense multi-page PDF decks.
+* **Loose Scripts Over Word-for-Word Scripts:** Supply bulleted winning angles, core pain/transformation triggers, mandatory product/UI visual beats, and forbidden claims — then let creators deliver in their own natural cadence (**3x higher authenticity**).
+* **Technical Asset Spec:** 9:16 vertical (or 16:9 for YouTube integrations), 4K 30fps/60fps, clean vocal audio with zero background hiss, raw unedited footage + clean voice tracks delivered alongside the final cut so your paid media team can test alternate 3-second hooks.
+* **Usage & Whitelisting Rights Upfront:** Always negotiate **90–180 day paid usage + Partnership Ad / Spark Ad whitelisting rights** in the initial contract so winning organic posts can immediately graduate into paid spend.
+
+---
+
+### Phase 3: Power-Law Cohort Economics, 70/20/10 Budgeting & Retention Optimization (Gamma Standard)
+Creator distribution follows an extreme power law — **the top post generates ~900x the views of the worst post, and the top 20% of posts drive 2/3 of total views**:
+* **Measure Cohorts, Never Individual Posts:** Evaluating creators one post at a time causes teams to kill the channel prematurely. Judge total monthly cohort spend against total monthly cohort signups, revenue, and retention.
+* **The 70 / 20 / 10 Budget Allocation:**
+  - **70% Low-Cost / High-Volume Bets:** Micro and emerging creators to maximize shots on goal and capture asymmetric viral hits.
+  - **20% Proven Mid-Tier Creators:** Reliable repeat performers with validated audience-product fit.
+  - **10% Experimental Big Swings:** New platforms, unexpected adjacent niches, or marquee flagship integrations.
+* **Optimize for 6-Month Retained Customers (Not Cheap CPMs):**
+  - Cheap top-of-funnel views often attract low-intent tourists. In Gamma's cohort data, **YouTube drove 41% of paid subscribers at 1/4 of TikTok's CPA** while compounding evergreen SEO and AI-search (AEO/GEO) visibility; **LinkedIn** delivered the **highest 6-month subscriber retention**.
+* **The ~70% Roster Refresh Rule:** When repeat creators' audiences saturate, effective CPMs spike **4–5x**. Systematically rotate out ~70% of saturated creators on a rolling cycle while continuously onboarding fresh voices.
+
+---
+
+### Phase 4: Dark-Social Attribution Triangulation (Eliminating Reach-Killing Links)
+Forcing creators to push tracked UTM links or clunky bio redirects suppresses organic algorithm reach and misses 70%+ of viewers who simply search your brand name later:
+* **Mandatory Randomized Onboarding HDYHAU:** Ask every new buyer/signup *"How did you first hear about us?"* with **randomized answer order** (to eliminate top-option position bias) and pipe responses directly into your revenue/cohort warehouse.
+* **The 0.93 Social-to-WOM Correlation Rule:** In Gamma's data, creator social surges and self-reported *"Word of Mouth / Friend"* signups moved together with a **0.93 correlation**. Credit roughly **~20% of incremental Word-of-Mouth volume** back to creator spend when calculating true blended creator CPA.
+* **Slow-Clock Validation:** For multi-million-dollar creator budgets, cross-check self-reported HDYHAU trends against quarterly geo/holdout incrementality tests (see Playbook 13, Phase 3 & 4).
+
+---
+
+### Phase 5: Paid Amplification via Meta Partnership Ads / Whitelisting (Cody Plofker & Dara Denney Standards)
+Never let a winning organic creator post die after 48 hours of feed decay:
+* **Meta Partnership Ads (Whitelisting) & TikTok Spark Ads:** Run your top-performing creator and founder videos **directly through the creator's personal handle** instead of the brand's corporate page. Partnership Ads routinely lower CPMs by **20%–35%** because real human profiles bypass feed ad-blindness.
+* **The 80/20 Creator Iteration Loop:** Once a creator asset wins in your 3:2:2 DCT sandbox (Playbook 03, Phase 4):
+  - **80% Iteration:** Test 3 new 3-second visual/verbal hooks on the same winning body, swap thumbnails, or re-shoot the exact winning script with a contrasting **creator archetype** (e.g., 45-year-old busy parent vs. 24-year-old young professional).
+  - **20% Big Swings:** Commission radical new angles and formats to stay ahead of creative fatigue.
+
+---
+
+### Phase 6: Team & Specialist Agency Operating Architecture
+* **The Internal Power Pair:** Never leave creator marketing solely to a brand/PR coordinator. Pair a **Partnerships Lead** (relationship-building, taste, negotiation, creator roster sourcing) directly with a **Growth / Data Lead** (cohort warehouse tracking, 6-month retention CPA, budget reallocation, whitelisting handoff).
+* **Specialist Agencies Over Generalists:** When scaling internationally or across multiple platforms (500+ posts/month), hire **platform-specialist** (e.g., YouTube-only or LinkedIn-only) or **country-specialist** boutique agencies rather than generalist "full-service influencer agencies" that mark up mediocre rosters.
+
+---
+
+## 4. The Drop-in Creator & Partnerships Growth Agent Prompt (Copy & Paste)
+
+```markdown
+You are a VP of Creator Partnerships & Growth Marketing who has scaled 500+/month creator engines (Gamma model) and 8-figure Meta Partnership Ad programs.
+
+I want you to build a complete 90-Day Creator, Influencer & Partnerships Growth Engine for:
+- Brand Name: {{BRAND_NAME}}
+- Business Model: [SPECIFY: D2C E-Commerce OR B2B SaaS]
+- Website / Offer: {{WEBSITE_URL}}
+- Target ICP: {{TARGET_ICP}}
+- Monthly Creator Budget: {{MONTHLY_BUDGET}}
+- Target nCAC / 6-Month LTV: {{TARGET_ECONOMICS}}
+
+Deliver an execution-ready blueprint following this 4-step framework:
+
+### STEP 1: Creator Archetype Mix & Platform Strategy
+1. Define the exact target creator profiles across **Pro Creators** (start here), **UGC Creators**, and **Customers**.
+2. Allocate {{MONTHLY_BUDGET}} across the **70 / 20 / 10 portfolio split** (Low-Cost Bets / Mid-Tier / Experimental) and specify which platforms prioritize volume vs. 6-month retained customers (YouTube, LinkedIn, TikTok, Instagram).
+
+### STEP 2: The 1-Page "Sweet Spot" Creator Brief
+Write a ready-to-send, strictly under-1-page creator brief for {{BRAND_NAME}} including:
+- Core problem/transformation angle and 3 loose hook options (no rigid word-for-word scripts).
+- 3 mandatory visual product/UI beats.
+- Deliverable, raw-footage, and 90-day Partnership Ad whitelisting specs.
+
+### STEP 3: Dark-Social Attribution & Cohort Scorecard
+Define:
+- Exact randomized HDYHAU onboarding question wording and options.
+- Cohort-level dashboard metrics (blended creator CPA, 20% WOM attribution adjustment, 6-month retained customer payback, and ~70% roster refresh triggers).
+
+### STEP 4: Paid Whitelisting & 90-Day Scaling Sprint
+Outline the exact handoff criteria to graduate top organic creator posts into Meta Partnership Ads / TikTok Spark Ads and run 80/20 hook + archetype iterations.
 ```
 
 ---

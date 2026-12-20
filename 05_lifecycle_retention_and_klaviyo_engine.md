@@ -367,12 +367,8 @@ Constantly blasting 20% discount codes to drive weekend revenue creates psycholo
 
 ---
 
-## 5.4. The 4-Layer AI Email Skill Architecture (Well Copy "MX" Blueprint)
-When encoding lifecycle retention workflows into an autonomous AI agent or skill (e.g., Claude / Antigravity skills), never stuff brand voice, SOPs, and swipe files into one monolithic prompt. Separate the architecture into **4 modular layers**:
-1. **Layer 1 — Router:** Classifies the incoming task (Campaign, Flow, Audit, Pop-up, or QA) and loads only the exact procedure needed.
-2. **Layer 2 — Procedures (SOPs):** Deterministic step-by-step execution playbooks (angle selection, brief generation, copy drafting, wireframe blocks, compliance checks).
-3. **Layer 3 — References:** Proven swipe libraries, SMS/subject-line formulas, layout frameworks, and Klaviyo deliverability/suppression specs.
-4. **Layer 4 — Brand Brain Memory:** Persistent brand-specific ground truth (customer research, VoC reviews, approved voice rules, forbidden phrases, and gold-standard sample copy).
+## 5.4. Autonomous AI Email Skill Architecture (Cross-Reference)
+When encoding this retention engine into an AI agent or Claude/Antigravity skill, use the **4-Layer Modular Skill Stack** (Layer 1 Router $\rightarrow$ Layer 2 Procedures $\rightarrow$ Layer 3 References $\rightarrow$ Layer 4 Brand Brain Memory — Well Copy "MX" Blueprint) documented in **[Playbook 14: AI-Native GTM, Brand Brain & Marketing Ops OS (Phase 2)](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)**.
 
 ---
 

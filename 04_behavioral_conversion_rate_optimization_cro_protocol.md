@@ -118,19 +118,14 @@ Standard e-commerce pop-ups convert at a dismal 2%–3%. By engineering high-con
    - In the slide-out cart drawer and checkout, insert a dual-timer block:
      - *"Your cart items are reserved for 14:59 minutes"* (Loss Aversion / anti-procrastination).
      - *"Order within 2 hrs 14 mins to receive it by Tuesday, Nov 18"* (Instant delivery certainty that dissolves the #1 hesitation).
-2. **The Asymmetrical Decoy Sizing Arbitrage (PDP):**
-   - For multi-size products: price the small size at 45 AED / $25, and price the 2.5x larger size at **50 AED / $28** (only 5 AED / $3 more).
-   - Exploits asymmetric dominance: framing the large size as an obvious bargain, shifting 80%+ of transactions to the higher tier and maximizing gross margin dollars.
-3. **Price Typography & Cognitive Friction Elimination:**
-   - **Remove all decimal points and trailing zeros:** Write **`$49`** or **`49 AED`**, never **`$49.00`** or **`49.00 AED`**.
-   - Shorter character length and fewer phonological syllables in the brain directly reduce perceived price magnitude.
-4. **The Sludge vs. Good Friction Audit (Katelyn Bourgoin / Behavioral Economics):**
+2. **Pricing Psychology & Decoy Sizing (Cross-Reference):** Apply Asymmetrical Decoy Sizing Arbitrage ("5 AED / \$3 Rule") and Zero/Dot Price Typography Elimination (`$49`, never `$49.00`) from **[Playbook 8: Offer & Pricing OS (Phase 4)](08_irresistible_offer_pricing_and_packaging_os.md)**.
+3. **The Sludge vs. Good Friction Audit (Katelyn Bourgoin / Behavioral Economics):**
    - **Purge Toxic "Sludge":** Audit and eliminate malicious friction designed to trap buyers (hidden rebates, buried cancellation flows, surprise auto-renewals). Sludge inflates short-term retention metrics while permanently destroying trust, LTV, and referrals—adopt proactive renewal reminders (SparkToro model).
    - **Deploy Calibrated "Good Friction":** Not all friction hurts conversion. High-ticket offers (e.g., \$100K engagements) *lose* trust with reckless 1-click checkout. Use **multi-step forms** (+10%+ conversion vs. single-step because perceived effort per step is tiny) and **gamified pop-ups** (spin-to-win ~2x opt-in rate) where micro-effort builds psychological commitment.
-5. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
+4. **AI Chatbot Name Personalization Protocol (Science Says, Aug 2026 — N=1,826):**
    - **The Lift:** Configure onsite AI chat assistants to **ask for the visitor's first name** at chat start (never creepily auto-pull full name + surname from account records) and use it naturally. Empirical testing shows **+15.1% purchase intent** and **+35.5% email opt-in**.
-   - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**.
-6. **Full-Funnel Behavioral Bias Matrix (TOF / MOF / BOF Audit Checklist):**
+   - **Two Strict Guardrails:** (a) The entire lift vanishes if the chatbot's product recommendations are inaccurate; (b) **Never overuse the name**—repeating a customer's name twice in a single sentence reverses the effect, triggering **+86.3% annoyance** and **-12.1% perceived helpfulness**. *(Full AI guardrails in [Playbook 14](14_ai_native_gtm_brand_brain_and_marketing_ops_os.md)).*
+5. **Full-Funnel Behavioral Bias Matrix (TOF / MOF / BOF Audit Checklist):**
    - **Top of Funnel (Attention):** Orienting response (pattern break), Negativity bias (lead with risk), Frequency illusion & Mere exposure (familiarity), Bizarreness / Von Restorff effect (odd one out), Cocktail party effect (call out buyer identity), Curiosity gap (open loop), Picture superiority (show, don't tell).
    - **Middle of Funnel (Trust & Desire):** Labour illusion (show the craft/work behind the product), Zeigarnik effect (leave an open loop or progress bar unfinished), Similarity-attraction (mirror buyer identity), Reciprocity (give concrete value first), Narrative transportation (story over feature list), IKEA effect (let buyers customize/build their bundle).
    - **Bottom of Funnel (Conversion):** Decoy effect (3-tier anchor), Choice overload reduction (trim options), Pain of paying reduction (reframe price, e.g., daily cost or small delivery fee), Default effect (pre-select best-value tier), Zero-price effect (free bonus/gift over small % off), Endowment effect (virtual try-on, quiz preview, or risk-free trial).
