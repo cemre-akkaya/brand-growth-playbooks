@@ -4,7 +4,7 @@
 This repository contains battle-tested, end-to-end strategic playbooks that bridge the gap between high-level executive theory and granular tactical execution. Built for founders, growth leaders, and autonomous AI agents (Claude Code, Antigravity, Cursor).
 
 Every framework is synthesized from the world's top 1% growth operators, performance creative directors, and conversion psychologists:
-* **Unit Economics & Financial Guardrails:** Taylor Holiday (Common Thread Collective - 4-Quarter P&L & E-Commerce Growth Equation), Cody Plofker (Jones Road Beauty - MER & nCAC).
+* **Executive Measurement, Unit Economics & CFO Alignment:** Avinash Kaushik (TMAI - Big 4 CxO KPIs, Two Clocks, CPiS/xStack Cheat Code, BLS & MMM Trust-but-Verify), Taylor Holiday (Common Thread Collective - 4-Quarter P&L & E-Commerce Growth Equation), Cody Plofker (Jones Road Beauty - MER & nCAC).
 * **Positioning, Category & JTBD:** Bob Moesta (Rewired Group - 4 Forces & Timeline Switch Protocol), April Dunford (*Obviously Awesome* & *Sales Pitch*), Peep Laja (Wynter / CXL - Message Resonance & Distinctiveness), Eugene Schwartz (*Breakthrough Advertising*).
 * **Performance Creative & Paid Scaling:** Cody Plofker (Creative Simplification & Partnership Ads), Dara Denney (Sweet Spot Briefs & 80/20 Iteration Matrix), Barry Hott (Ugly Ads & Lo-Fi Subconscious Bypassing), Nick Shackelford (3:2:2 DCT & Cost Cap Scaling).
 * **Behavioral CRO & Funnel Architecture:** Flint McGlaughlin (MECLABS Heuristic $C = 4m + 3v + 2(i-f) - 2a$), Oliver Kenyon (ConversionWise - ATIDFA Above-The-Fold Wireframes), Rishi Rawat (Frictionless Commerce - 9 Truths of E-Commerce Shoppers), Baymard Institute (18-Point Mobile Checkout Heuristics).
@@ -32,7 +32,7 @@ Then prompt the agent:
 
 ---
 
-## 📚 The 11 Strategic Pillars & Playbooks
+## 📚 The 13 Strategic Pillars & Playbooks
 
 | Playbook | Core Methodology & Frameworks | File |
 | :--- | :--- | :--- |
@@ -49,13 +49,14 @@ Then prompt the agent:
 | **10. Generative Engine Opt (GEO)**| Inverted Pyramid direct answer rule, AI Overview & Perplexity citation, entity consensus | [`10_generative_engine_optimization_geo_and_ai_search_os.md`](10_generative_engine_optimization_geo_and_ai_search_os.md) |
 | **11. E-Commerce & Shopify PDP** | Grüns daily cost model, PLP Quick-Add drawers, Cart Reservation & Delivery dual-clock, Free Gift Ladders | [`11_ecommerce_pdp_and_funnel_architecture_os.md`](11_ecommerce_pdp_and_funnel_architecture_os.md) |
 | **12. Agency Master Onboarding** | Dual-Deliverable architecture: Executive Strategy Blueprint + 30-60-90 Day Modular Action Plan | [`12_agency_brand_onboarding_and_30_60_90_action_plan.md`](12_agency_brand_onboarding_and_30_60_90_action_plan.md) |
+| **13. Executive Measurement & CFO OS** | Big 4 CxO KPIs (CPiS, NIL, CPIL), Two Clocks, xStack Cheat Code, BLS & MMM Trust-but-Verify, 4-Quarter P&L | [`13_executive_measurement_and_cfo_alignment_os.md`](13_executive_measurement_and_cfo_alignment_os.md) |
 | **Reference Vault** | Curated video teardowns, swipe files, and creator reels directory | [`CREATOR_VIDEO_REFERENCE_VAULT.md`](CREATOR_VIDEO_REFERENCE_VAULT.md) |
 
 ---
 
 ## ⚡ The 7-Day Brand Audit Sprint (Repeatable Agency Cadence)
 When taking on any new brand, execute the playbooks along this 7-day chronological track:
-* **Day 1:** Unit Economics & Financial Guardrails (MER, Break-Even ROAS, CM1/CM2, `pull_brand_dossier.py`) ➔ *Playbook 00 & 01*
+* **Day 1:** Unit Economics, Incrementality & Financial Guardrails (MER, Break-Even ROAS, CM1/CM2, Big 4 CxO KPIs, `pull_brand_dossier.py`) ➔ *Playbook 00 & 13*
 * **Day 2:** Voice of Customer Mining (Scraping 100 2/3-star reviews & Reddit, Flaw Mine) ➔ *Playbook 09 & 01*
 * **Day 3:** JTBD Positioning & Switch Analysis (Bob Moesta 4 Forces & Timeline Switch Interviews) ➔ *Playbook 02*
 * **Day 4:** Offer Architecture & Pricing (Grand Slam Bundles, Decoy Sizing, No-Dot Typography) ➔ *Playbook 08 & 11*

@@ -164,7 +164,7 @@ Never scale paid ad budgets purely on platform-reported CPA/ROAS. Ad platforms c
   3. Compute **Marginal xStack CPiS** to decide where to scale vs. cut:
      - *Google on top of TikTok:* $1{,}000 - 750 = 250$ marginal orders $\rightarrow$ **\$400 marginal CPiS** (**cut**).
      - *TikTok on top of Google:* $1{,}000 - 400 = 600$ marginal orders $\rightarrow$ **\$167 marginal CPiS** (**scale**).
-  4. Reallocate iteratively (e.g., \$125K TikTok / \$75K Google) or run a **Mixture Experiment** (0/25/37.5/50/62.5/75/100% splits) to find the exact diminishing-returns point. *(See Playbook 1, Phase 0.2.1 for full CFO/measurement integration.)*
+  4. Reallocate iteratively (e.g., \$125K TikTok / \$75K Google) or run a **Mixture Experiment** (0/25/37.5/50/62.5/75/100% splits) to find the exact diminishing-returns point. *(See Playbook 13, Phase 4 & 5 for full CFO/Board measurement, BLS, and MMM Trust-but-Verify integration.)*
 
 ---
 
